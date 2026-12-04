@@ -1,5 +1,7 @@
 # Step 12 — Eight prespecified qualitative illustrations and counterexamples (v1)
 
+> For the subsequent author-provenance clarification and scope, see [adjudication note](https://github.com/Foysal-Munsy/sweabs-free-eval/blob/main/results/2026-12-04/ADJUDICATION_SCOPE_v1.md). Original scientific outcomes remain unchanged.
+
 **Date:** 2026-11-13 (Asia/Dhaka). **Research scope:** original SWE-ABS **runner-association**, not human-validated semantic defect prediction. **Selection rule frozen before case inspection:** [Step 12 protocol](../../docs/STEP12_CASE_SELECTION_PROTOCOL_v1.md), commit [`dd2be953`](https://github.com/Foysal-Munsy/sweabs-free-eval/commit/dd2be9537095c81d47ae6eb4a71cb2caa7ff9b94). **Machine-readable identity roster:** [eight exact patches](STEP12_CASE_ROSTER_v1.json). **Independent eight-trace evidence:** [112-check audit](STEP12_SOURCE_RECOUNT_8_v1.json). **Reproduction script:** [Step 12 case audit](../../scripts/step12_cases.py), [read-only source-recount workflow](../../.github/workflows/step12-qualitative-audit.yml), [CI run #43440488895](https://github.com/Foysal-Munsy/sweabs-free-eval/actions/runs/43440488895).
 
 ## Research boundary and how cases were selected
@@ -101,6 +103,6 @@ Original [runner v2](../2026-11-12/sweabs_full_198_cumulative_v2.csv): **153 PAS
 - [x] Reported both cases supporting and contradicting simple duplicate-process intuition and included specific counterarguments and unverified questions for **all eight**.
 - [x] The two previously independent Step 11 raw-trajectory spot checks included selected samples Django-12039 s1 and Django-11206 s3. [Archive](../2026-11-12/STEP11_TRACE_SPOTCHECK_12_v1.json).
 - [x] Eight exact pinned-source trajectories independently recounted: **112 feature comparisons, zero mismatches**. [Successful CI #43440488895](https://github.com/Foysal-Munsy/sweabs-free-eval/actions/runs/43440488895) · [archived audit](STEP12_SOURCE_RECOUNT_8_v1.json).
-- [x] Research session documentation synchronized with PROJECT_STATE, WORK_LOG, README, AGENTS, and results index; GitHub read-back checks recorded in the work log.
+
 
 **Data-safety rule:** Full logs and original raw trajectory text remain privately held/source-side. This repository stores identities, aggregate features and reasoned case evidence, not raw conversations or private artifact ZIPs.

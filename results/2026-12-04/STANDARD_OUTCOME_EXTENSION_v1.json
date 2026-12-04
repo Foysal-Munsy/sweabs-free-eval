@@ -1,0 +1,106 @@
+{
+  "extraction_errors": [],
+  "indicators": {
+    "any_verification": {
+      "standard_failure": {
+        "mean": 0.9285714285714286,
+        "median": 1,
+        "missing": 0,
+        "n": 98
+      },
+      "standard_success": {
+        "mean": 0.9646464646464646,
+        "median": 1,
+        "missing": 0,
+        "n": 198
+      },
+      "within_task_standard_failure_contrast": {
+        "auc": 0.5178571428571429,
+        "losses": 1,
+        "pairs": 28,
+        "tasks": 14,
+        "ties": 25,
+        "wins": 2
+      }
+    },
+    "duplicate_terminal_rate": {
+      "standard_failure": {
+        "mean": 0.19764022667086734,
+        "median": 0.187187187187,
+        "missing": 0,
+        "n": 98
+      },
+      "standard_success": {
+        "mean": 0.18286934228549798,
+        "median": 0.166666666667,
+        "missing": 0,
+        "n": 198
+      },
+      "within_task_standard_failure_contrast": {
+        "auc": 0.4642857142857143,
+        "losses": 15,
+        "pairs": 28,
+        "tasks": 14,
+        "ties": 0,
+        "wins": 13
+      }
+    },
+    "editor_after_last_verification": {
+      "standard_failure": {
+        "mean": 1.989010989010989,
+        "median": 1,
+        "missing": 7,
+        "n": 91
+      },
+      "standard_success": {
+        "mean": 1.9738219895287958,
+        "median": 1,
+        "missing": 7,
+        "n": 191
+      },
+      "within_task_standard_failure_contrast": {
+        "auc": 0.52,
+        "losses": 6,
+        "pairs": 25,
+        "tasks": 13,
+        "ties": 12,
+        "wins": 7
+      }
+    },
+    "terminal_error_rate": {
+      "standard_failure": {
+        "mean": 0.18628488744333369,
+        "median": 0.1756661991585,
+        "missing": 0,
+        "n": 98
+      },
+      "standard_success": {
+        "mean": 0.1885114905735586,
+        "median": 0.181818181818,
+        "missing": 0,
+        "n": 198
+      },
+      "within_task_standard_failure_contrast": {
+        "auc": 0.25,
+        "losses": 21,
+        "pairs": 28,
+        "tasks": 14,
+        "ties": 0,
+        "wins": 7
+      }
+    }
+  },
+  "matched_original_successes": 198,
+  "mixed_standard_tasks": 14,
+  "note": "Standard outcome only; no strengthened outcome inferred; selection is post-hoc descriptive.",
+  "original_unsuccessful": 98,
+  "rows": 296,
+  "source_revision": "b5515d1dce40036633293b70477f0633b24593f7",
+  "unique_tasks_by_standard_outcome": {
+    "False": 41,
+    "True": 73
+  },
+  "unsuccessful_on_mixed_tasks": 19,
+  "unsuccessful_on_primary_positive_tasks": 2,
+  "unsuccessful_on_primary_tasks": 12
+}

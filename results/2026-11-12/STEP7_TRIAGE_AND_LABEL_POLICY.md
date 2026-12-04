@@ -1,5 +1,7 @@
 # Step 7 — UNVERIFIED triage and provisional analysis-eligibility freeze (v1)
 
+> Historical record; for the subsequent retrospective author-provenance clarification and scope, see [2026-12-04 adjudication note](https://github.com/Foysal-Munsy/sweabs-free-eval/blob/main/results/2026-12-04/ADJUDICATION_SCOPE_v1.md). Original scientific outcomes remain unchanged.
+
 **Date:** 2026-11-12 (Asia/Dhaka)  
 **Status:** DONE **for documentary triage, versioned provisional eligibility and sensitivity policy**. NOT a completed oracle adjudication, a confirmed exact-patch rerun, or a final semantic correctness-label freeze.  
 **Research unit:** `(sample, instance_id, patch_sha256)`; identical task IDs across samples are separate agent runs but statistically dependent.
@@ -58,11 +60,11 @@ Run `python scripts/build_step7_analysis_labels.py --check` at repository root t
 
 No benchmark rerun, human/maintainer adjudication, or newly claimed semantic correctness has occurred in this Step 7 documentary freeze. Existing Actions artifact retention is 14 days per [workflow](../../.github/workflows/sweabs-pilot.yml); use the private archival evidence per [manifest](MANIFEST.md) after expiry.
 
-## Remaining validation and handoff
+## Remaining scientific validation
 
 1. **Step 8 NEXT:** Freeze trajectory indicator definitions, event-parsing rules, missingness rules and leakage restrictions **without inspecting indicator–outcome association**. Do not begin fitting models yet.
 2. As a separately tracked validation stream, first design a **non-destructive exact-patch test protocol** for the four overlap runs; verify the full `requests-1142` patch diff; identify which skipped tests are newly enhanced and whether a backend-specific targeted rerun can execute them. Rerun only under explicitly recorded, comparable harness and dataset revisions. **No blind workflow-dispatch reruns.**
 3. Seek human/maintainer or credible issue-specific oracle review for Step 6's 16 unresolved, 2 environment-sensitive and 4 test-questioned FAILs, as well as checks on the 9 review-supported cases before any final semantic-accuracy claim.
-4. Keep `AGENTS.md`, `docs/PROJECT_STATE.md`, `docs/WORK_LOG.md`, `README.md`, and [results index](../README.md) synchronized after new evidence. Preserve all original run outcomes.
+
 
 **Research status:** Feature extraction, statistical modeling, trajectory-based prediction, and paper conclusions have **not** begun. A versioned, transparent provisional analysis-label gate exists; it is not the publication-ready ground truth.

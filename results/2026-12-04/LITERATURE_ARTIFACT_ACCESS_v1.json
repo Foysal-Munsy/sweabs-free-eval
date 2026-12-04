@@ -1,0 +1,75 @@
+{
+  "agentlens_repo": {
+    "content_type": "application/json; charset=utf-8",
+    "default_branch": "main",
+    "final_url": "https://api.github.com/repos/agentlens-framework/agentlens",
+    "full_name": "agentlens-framework/agentlens",
+    "license": "MIT",
+    "status": 200,
+    "url": "https://api.github.com/repos/agentlens-framework/agentlens"
+  },
+  "datacite_control": {
+    "content_type": "application/json; charset=utf-8",
+    "doi": "10.48550/arxiv.2607.06184",
+    "final_url": "https://api.datacite.org/dois/10.48550/arXiv.2607.06184",
+    "state": "findable",
+    "status": 200,
+    "titles": [
+      {
+        "title": "What Resolve Rate Hides: Trajectory Structure Diagnostics for Coding Agents"
+      }
+    ],
+    "url": "https://api.datacite.org/dois/10.48550/arXiv.2607.06184"
+  },
+  "traceprobe_datacite": {
+    "content_type": "application/json; charset=utf-8",
+    "doi": "10.5281/zenodo.20789918",
+    "final_url": "https://api.datacite.org/dois/10.5281/zenodo.20789918",
+    "state": "findable",
+    "status": 200,
+    "titles": [
+      {
+        "title": "TraceProbe: Diagnosing Coding-Agent Behavior from Trajectory Structure"
+      }
+    ],
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.20789918"
+  },
+  "traceprobe_doi": {
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://zenodo.org/records/20789918",
+    "status": 200,
+    "url": "https://doi.org/10.5281/zenodo.20789918"
+  },
+  "traceprobe_zenodo": {
+    "access": "open",
+    "content_type": "application/json",
+    "doi": "10.5281/zenodo.20789918",
+    "files": [
+      {
+        "checksum": "md5:d7d442aeb712bd5f31351b91ce51b124",
+        "key": "artifact.tar.gz",
+        "size": 280395618
+      }
+    ],
+    "final_url": "https://zenodo.org/api/records/20789918",
+    "status": 200,
+    "title": "TraceProbe: Diagnosing Coding-Agent Behavior from Trajectory Structure",
+    "url": "https://zenodo.org/api/records/20789918"
+  },
+  "zenodo_control": {
+    "access": "open",
+    "content_type": "application/json",
+    "doi": "10.48550/arXiv.2207.06058",
+    "files": [
+      {
+        "checksum": "md5:9a2b0be152d5a614a3ee271f5e7265ef",
+        "key": "2207.06058.pdf",
+        "size": 7684693
+      }
+    ],
+    "final_url": "https://zenodo.org/api/records/8202473",
+    "status": 200,
+    "title": "Structure PLP-SLAM: Efficient Sparse Mapping and Localization using Point, Line and Plane for Monocular, RGB-D and Stereo Cameras",
+    "url": "https://zenodo.org/api/records/8202473"
+  }
+}

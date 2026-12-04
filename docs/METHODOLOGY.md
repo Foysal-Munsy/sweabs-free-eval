@@ -14,6 +14,8 @@ The evaluated augmented-test source is [OpenAgentLab/SWE-Bench_Verified_ABS](htt
 
 The immutable cumulative run-v2 record reports **153 PASS, 31 provisional FAIL and 14 UNVERIFIED**. Documentary inspection of 31 FAILs found **9 issue-aligned, 4 invalid-test, 2 environment-sensitive and 16 unresolved**. The reviewer categories are not independently expert-adjudicated semantic correctness labels. Original UNVERIFIED cases remain unchanged despite separately versioned supported-backend and patch-preserving probes. Sources: [original runner table](../results/2026-11-12/sweabs_full_198_cumulative_v2.csv), [31-case documentary review](../results/2026-11-12/STEP6_FAIL_VALIDITY_REVIEW.md), [scope-limited validity decision](../results/2026-11-12/STEP11_SCOPE_LIMITED_CLOSURE_DECISION_v1.md).
 
+The original dispositions are single-author judgments according to the [retrospective author report](../results/2026-12-04/AUTHOR_ADJUDICATION_PROVENANCE_v1.md). The [post-hoc scope clarification](../results/2026-12-04/ADJUDICATION_SCOPE_v1.md) retains the original conservative and alternative policies. Independent human review was not conducted; no inter-rater or temporal agreement statistic is available. Documentary audits and sensitivity analyses do not establish semantic ground truth.
+
 ## Four frozen indicators
 
 From chronological original assistant tool calls and explicitly matched tool replies:

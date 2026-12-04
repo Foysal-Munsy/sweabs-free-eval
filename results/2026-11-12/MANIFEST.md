@@ -1,5 +1,7 @@
 # 2026-11-12 Evaluation Evidence Manifest
 
+> Historical record; for the subsequent retrospective author-provenance clarification and scope, see [2026-12-04 adjudication note](https://github.com/Foysal-Munsy/sweabs-free-eval/blob/main/results/2026-12-04/ADJUDICATION_SCOPE_v1.md). Original scientific outcomes remain unchanged.
+
 **Status:** Archival of provisional strengthened-test labels and audit provenance. Not a final semantic-correctness dataset. This manifest is a record of verified bytes and storage locations as of 2026-11-12.
 
 ## Step 11 bounded completion: verified new controlled runs and limited scientific decision (2026-11-12)
@@ -160,7 +162,7 @@ Key external sources checked directly: [RFC 7231 §7.1.1.1](https://www.rfc-edit
 
 **Single correction:** Sample 1 offset 58, `sympy__sympy-23413`, **FAIL → UNVERIFIED**. Model patch's modified test file disappeared from post-test repository diff, so exact-patch persistence was not established. The raw 7-pass/1-exception observation remains recorded. `psf__requests-1142` remains UNVERIFIED despite 15 passing tests because its large generated/build patch was not fully repository-diff-verified. See [Step 5 report](STEP5_RECONCILIATION_REPORT.md).
 
-**Private historical raw evidence:** `sweabs_historical_83_raw_evidence_private.zip` (2,790,331 bytes; 86 ZIP entries; SHA-256 `cc7c5f4280c3dd7e4ccfb34f55ea151f472435e33d1e7465fb73cf9c75c586e4`). It contains 83 original selected per-patch ZIPs and the earlier failed Sample 1 offset-5 attempt. Stored only in the owner's private ChatGPT Library at `/Research/SWE-ABS/2026-11-12/sweabs_historical_83_raw_evidence_private.zip`; materialized back and ZIP+checksum verified. **Not publicly available on GitHub.** The earlier 5.1 MB raw ZIP for Samples 2–3 is preserved separately below.
+**Private historical raw evidence:** `sweabs_historical_83_raw_evidence_private.zip` (2,790,331 bytes; 86 ZIP entries; SHA-256 `cc7c5f4280c3dd7e4ccfb34f55ea151f472435e33d1e7465fb73cf9c75c586e4`). It contains 83 original selected per-patch ZIPs and the earlier failed Sample 1 offset-5 attempt. Stored only in the owner's private ChatGPT Library at `[restricted archive location omitted]`; materialized back and ZIP+checksum verified. **Not publicly available on GitHub.** The earlier 5.1 MB raw ZIP for Samples 2–3 is preserved separately below.
 
 **Step 5 completion:** Historical 83-row v1-to-v2 identity and all 83 artifact audits reviewed, one correction versioned. Semantic validity of the remaining 31 FAIL cases is **not** established; this is Step 6. No new evaluation runs or trajectory features were created in Step 5.
 
@@ -184,10 +186,10 @@ Key external sources checked directly: [RFC 7231 §7.1.1.1](https://www.rfc-edit
 | --- | ---: | --- |
 | `sweabs_full_audit_evidence_bundle.zip` | 5136675 | `b7f5fd76f747a23a83fb5b2d5e2c355d6123c2e2c9ddfe6fea974b3ac3c73d99` |
 
-- Saved to the repository owner's **private ChatGPT Library** at `/Research/SWE-ABS/2026-11-12/sweabs_full_audit_evidence_bundle.zip`.
+Restricted evidence retained by the study custodian; public redistribution requires authorization and privacy review. Verify the archived digest before any authorized use.
 - Independently materialized back from the Library; digest matched the original ZIP; `zipfile.testzip()` passed and 140 archive entries were visible.
 - Contents: 135 per-patch ZIPs for Samples 2 and 3, plus the historical 83-row CSV, 198-row CSV, 115-row audit evidence CSV, audit report and audit script. **Sample 1 raw per-patch ZIPs are not in this bundle**; consult the corresponding GitHub Actions history and the older audit checkpoint.
-- **Private limitation:** The Library archive is accessible via the owner's ChatGPT file Library, **not to a public reader or an arbitrary unauthenticated AI**. The GitHub repository does **not** host this ZIP. An external long-term/public distribution decision remains a separate consideration.
+- **Access limitation:** Original raw archives are not hosted publicly; independent public raw-source replay is therefore not guaranteed.
 - Public-release suitability review: a recursive scan found email-address-like strings and password-like assignment patterns inside nested test files and logs. No obvious GitHub PAT, GitHub fine-grained PAT, AWS access-key pattern, or private-key block matched the limited detector set. **This is not a guarantee of no secrets**; the ZIP was intentionally **not publicly committed or shared** pending stronger review.
 
 ## Integrity / usage instructions
@@ -200,7 +202,7 @@ sha256sum results/2026-11-12/sweabs_samples2_3_full_audit_evidence_115.csv
 sha256sum results/2026-11-12/sweabs_full_198_audit_report.md
 ```
 
-To retrieve the private ZIP in a future authorized chat, inspect the **Library**, look under `/Research/SWE-ABS/2026-11-12`, materialize the file, and verify SHA-256 before using it. Do not assume the path is available to other users, public GitHub readers, or unconnected assistants.
+Restricted evidence retained by the study custodian; public redistribution requires authorization and privacy review. Verify the archived digest before any authorized use.
 
 **Historical audit script caveat:** `sweabs_full_audit.py` was archived verbatim as an audit provenance artifact and has session-specific paths (`ROOT=/mnt/data`). It was **not** refactored or rerun in this archival step; use with its original input folder layout and review before adapting.
 

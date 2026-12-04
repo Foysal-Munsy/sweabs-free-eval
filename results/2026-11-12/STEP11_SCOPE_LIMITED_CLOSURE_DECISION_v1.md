@@ -1,9 +1,11 @@
 # Step 11 — Final validity and robustness decision for a bounded empirical study
 
+> Historical record; for the subsequent retrospective author-provenance clarification and scope, see [2026-12-04 adjudication note](https://github.com/Foysal-Munsy/sweabs-free-eval/blob/main/results/2026-12-04/ADJUDICATION_SCOPE_v1.md). Original scientific outcomes remain unchanged.
+
 **Date:** 2026-11-12 (Asia/Dhaka).  
 **Decision:** **Step 11 DONE for source-frozen, exact-patch, task-aware, *runner-association* analysis with unverified semantic truth explicitly retained.** This decision **does NOT** certify that all augmented tests are valid, all original UNVERIFIED outcomes were resolved, all 31 FAILs are semantic bugs, or the method predicts generalizable coding-agent unreliability.
 
-This is a *formal limitations/eligibility closure* under the existing [PROJECT_STATE handoff protocol](../../docs/PROJECT_STATE.md), not a post-hoc replacement of outcome definitions. It permits Step 12 qualitative reporting **only with the original frozen Step 7 primary and all prespecified sensitivity screens intact**. A journal claim about real semantic defects or robust prediction would still require additional independent validity evidence; closing a bounded milestone does not satisfy that higher bar.
+This is a *formal limitations/eligibility closure* under the existing [research evidence index](../../docs/PROJECT_STATE.md), not a post-hoc replacement of outcome definitions. It permits Step 12 qualitative reporting **only with the original frozen Step 7 primary and all prespecified sensitivity screens intact**. A journal claim about real semantic defects or robust prediction would still require additional independent validity evidence; closing a bounded milestone does not satisfy that higher bar.
 
 ## Evidence inventory and technical checks actually executed
 

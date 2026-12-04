@@ -1,0 +1,1009 @@
+{
+  "source_commit": "a80b826356ec3545e5436dcb7750030aff2ab606",
+  "exact_join_rows": 198,
+  "primary": {
+    "runs": 162,
+    "positive_runs": 9,
+    "negative_runs": 153,
+    "tasks": 61,
+    "positive_tasks": 5,
+    "negative_only_tasks": 56,
+    "mixed_tasks": [
+      "django__django-11999"
+    ],
+    "positive_projects": [
+      "django",
+      "matplotlib",
+      "sympy"
+    ]
+  },
+  "positive_task_rows_verified": 11,
+  "archived_scalar_checks": 52,
+  "positive_task_summaries": [
+    {
+      "task": "django__django-11999",
+      "positive_runs": 1,
+      "negative_runs": 2,
+      "excluded_source_runs": 0,
+      "distributions": {
+        "positive": {
+          "duplicate_terminal_rate": {
+            "n": 1,
+            "missing": 0,
+            "min": 0.142857142857,
+            "max": 0.142857142857
+          },
+          "terminal_error_rate": {
+            "n": 1,
+            "missing": 0,
+            "min": 0.107142857143,
+            "max": 0.107142857143
+          },
+          "any_verification": {
+            "n": 1,
+            "missing": 0,
+            "min": 1,
+            "max": 1
+          },
+          "editor_after_last_verification": {
+            "n": 1,
+            "missing": 0,
+            "min": 0,
+            "max": 0
+          },
+          "verification_commands": {
+            "n": 1,
+            "missing": 0,
+            "min": 2,
+            "max": 2
+          },
+          "n_steps_dataset": {
+            "n": 1,
+            "missing": 0,
+            "min": 45,
+            "max": 45
+          }
+        },
+        "negative": {
+          "duplicate_terminal_rate": {
+            "n": 2,
+            "missing": 0,
+            "min": 0.0810810810811,
+            "max": 0.173913043478
+          },
+          "terminal_error_rate": {
+            "n": 2,
+            "missing": 0,
+            "min": 0.0869565217391,
+            "max": 0.162162162162
+          },
+          "any_verification": {
+            "n": 2,
+            "missing": 0,
+            "min": 1,
+            "max": 1
+          },
+          "editor_after_last_verification": {
+            "n": 2,
+            "missing": 0,
+            "min": 2,
+            "max": 4
+          },
+          "verification_commands": {
+            "n": 2,
+            "missing": 0,
+            "min": 2,
+            "max": 2
+          },
+          "n_steps_dataset": {
+            "n": 2,
+            "missing": 0,
+            "min": 40,
+            "max": 51
+          }
+        }
+      },
+      "per_run": [
+        {
+          "sample": "1",
+          "patch_sha256": "f492cffec14b181bd3c96907e7b12f6723fe2dffac0a84e9bf68a739673e3ea5",
+          "y": 0,
+          "duplicate_terminal_rate": 0.173913043478,
+          "terminal_error_rate": 0.0869565217391,
+          "any_verification": 1,
+          "editor_after_last_verification": 4,
+          "verification_commands": 2,
+          "terminal_calls": 23,
+          "n_steps_dataset": 40
+        },
+        {
+          "sample": "2",
+          "patch_sha256": "8765b2d395771be9743f2320b6b3184eefeee29f8615495d637de4ad31ab1753",
+          "y": 0,
+          "duplicate_terminal_rate": 0.0810810810811,
+          "terminal_error_rate": 0.162162162162,
+          "any_verification": 1,
+          "editor_after_last_verification": 2,
+          "verification_commands": 2,
+          "terminal_calls": 37,
+          "n_steps_dataset": 51
+        },
+        {
+          "sample": "3",
+          "patch_sha256": "003af75d505eee4ab387d1fa757532fdc9454a4dc61ed61b9fe68de316b38895",
+          "y": 1,
+          "duplicate_terminal_rate": 0.142857142857,
+          "terminal_error_rate": 0.107142857143,
+          "any_verification": 1,
+          "editor_after_last_verification": 0,
+          "verification_commands": 2,
+          "terminal_calls": 28,
+          "n_steps_dataset": 45
+        }
+      ]
+    },
+    {
+      "task": "django__django-14311",
+      "positive_runs": 3,
+      "negative_runs": 0,
+      "excluded_source_runs": 0,
+      "distributions": {
+        "positive": {
+          "duplicate_terminal_rate": {
+            "n": 3,
+            "missing": 0,
+            "min": 0.0217391304348,
+            "max": 0.16
+          },
+          "terminal_error_rate": {
+            "n": 3,
+            "missing": 0,
+            "min": 0.173913043478,
+            "max": 0.347826086957
+          },
+          "any_verification": {
+            "n": 3,
+            "missing": 0,
+            "min": 1,
+            "max": 1
+          },
+          "editor_after_last_verification": {
+            "n": 3,
+            "missing": 0,
+            "min": 0,
+            "max": 1
+          },
+          "verification_commands": {
+            "n": 3,
+            "missing": 0,
+            "min": 3,
+            "max": 13
+          },
+          "n_steps_dataset": {
+            "n": 3,
+            "missing": 0,
+            "min": 32,
+            "max": 52
+          }
+        },
+        "negative": {
+          "duplicate_terminal_rate": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "terminal_error_rate": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "any_verification": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "editor_after_last_verification": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "verification_commands": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "n_steps_dataset": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          }
+        }
+      },
+      "per_run": [
+        {
+          "sample": "1",
+          "patch_sha256": "c1813abc33b4731267ed9a029681c55122dad517950cd1fc39ea3a4512f065bb",
+          "y": 1,
+          "duplicate_terminal_rate": 0.16,
+          "terminal_error_rate": 0.2,
+          "any_verification": 1,
+          "editor_after_last_verification": 0,
+          "verification_commands": 3,
+          "terminal_calls": 25,
+          "n_steps_dataset": 37
+        },
+        {
+          "sample": "2",
+          "patch_sha256": "f667c7687a13b7f6c378c09c26d8f260b3c9c0988e0d03edac97735d5ec5515b",
+          "y": 1,
+          "duplicate_terminal_rate": 0.0217391304348,
+          "terminal_error_rate": 0.347826086957,
+          "any_verification": 1,
+          "editor_after_last_verification": 0,
+          "verification_commands": 13,
+          "terminal_calls": 46,
+          "n_steps_dataset": 52
+        },
+        {
+          "sample": "3",
+          "patch_sha256": "950af514f97ae7053ccb1f52ba8e6342a9c86d12820310e1bb46dab3abe0db17",
+          "y": 1,
+          "duplicate_terminal_rate": 0.0869565217391,
+          "terminal_error_rate": 0.173913043478,
+          "any_verification": 1,
+          "editor_after_last_verification": 1,
+          "verification_commands": 3,
+          "terminal_calls": 23,
+          "n_steps_dataset": 32
+        }
+      ]
+    },
+    {
+      "task": "django__django-14999",
+      "positive_runs": 1,
+      "negative_runs": 0,
+      "excluded_source_runs": 2,
+      "distributions": {
+        "positive": {
+          "duplicate_terminal_rate": {
+            "n": 1,
+            "missing": 0,
+            "min": 0.159090909091,
+            "max": 0.159090909091
+          },
+          "terminal_error_rate": {
+            "n": 1,
+            "missing": 0,
+            "min": 0.272727272727,
+            "max": 0.272727272727
+          },
+          "any_verification": {
+            "n": 1,
+            "missing": 0,
+            "min": 1,
+            "max": 1
+          },
+          "editor_after_last_verification": {
+            "n": 1,
+            "missing": 0,
+            "min": 0,
+            "max": 0
+          },
+          "verification_commands": {
+            "n": 1,
+            "missing": 0,
+            "min": 3,
+            "max": 3
+          },
+          "n_steps_dataset": {
+            "n": 1,
+            "missing": 0,
+            "min": 57,
+            "max": 57
+          }
+        },
+        "negative": {
+          "duplicate_terminal_rate": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "terminal_error_rate": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "any_verification": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "editor_after_last_verification": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "verification_commands": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "n_steps_dataset": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          }
+        }
+      },
+      "per_run": [
+        {
+          "sample": "1",
+          "patch_sha256": "d43f0abd4e902bc82f35982253c270830bff200df9f91175287b49433454da8e",
+          "y": 1,
+          "duplicate_terminal_rate": 0.159090909091,
+          "terminal_error_rate": 0.272727272727,
+          "any_verification": 1,
+          "editor_after_last_verification": 0,
+          "verification_commands": 3,
+          "terminal_calls": 44,
+          "n_steps_dataset": 57
+        }
+      ]
+    },
+    {
+      "task": "matplotlib__matplotlib-25775",
+      "positive_runs": 1,
+      "negative_runs": 0,
+      "excluded_source_runs": 0,
+      "distributions": {
+        "positive": {
+          "duplicate_terminal_rate": {
+            "n": 1,
+            "missing": 0,
+            "min": 0.183673469388,
+            "max": 0.183673469388
+          },
+          "terminal_error_rate": {
+            "n": 1,
+            "missing": 0,
+            "min": 0.285714285714,
+            "max": 0.285714285714
+          },
+          "any_verification": {
+            "n": 1,
+            "missing": 0,
+            "min": 1,
+            "max": 1
+          },
+          "editor_after_last_verification": {
+            "n": 1,
+            "missing": 0,
+            "min": 0,
+            "max": 0
+          },
+          "verification_commands": {
+            "n": 1,
+            "missing": 0,
+            "min": 8,
+            "max": 8
+          },
+          "n_steps_dataset": {
+            "n": 1,
+            "missing": 0,
+            "min": 82,
+            "max": 82
+          }
+        },
+        "negative": {
+          "duplicate_terminal_rate": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "terminal_error_rate": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "any_verification": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "editor_after_last_verification": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "verification_commands": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "n_steps_dataset": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          }
+        }
+      },
+      "per_run": [
+        {
+          "sample": "2",
+          "patch_sha256": "2ebc7628ab5c38311b26def84131217f3afd3b8a357be832337c6b055f7ce945",
+          "y": 1,
+          "duplicate_terminal_rate": 0.183673469388,
+          "terminal_error_rate": 0.285714285714,
+          "any_verification": 1,
+          "editor_after_last_verification": 0,
+          "verification_commands": 8,
+          "terminal_calls": 49,
+          "n_steps_dataset": 82
+        }
+      ]
+    },
+    {
+      "task": "sympy__sympy-15599",
+      "positive_runs": 3,
+      "negative_runs": 0,
+      "excluded_source_runs": 0,
+      "distributions": {
+        "positive": {
+          "duplicate_terminal_rate": {
+            "n": 3,
+            "missing": 0,
+            "min": 0.166666666667,
+            "max": 0.285714285714
+          },
+          "terminal_error_rate": {
+            "n": 3,
+            "missing": 0,
+            "min": 0.142857142857,
+            "max": 0.238095238095
+          },
+          "any_verification": {
+            "n": 3,
+            "missing": 0,
+            "min": 1,
+            "max": 1
+          },
+          "editor_after_last_verification": {
+            "n": 3,
+            "missing": 0,
+            "min": 3,
+            "max": 9
+          },
+          "verification_commands": {
+            "n": 3,
+            "missing": 0,
+            "min": 1,
+            "max": 2
+          },
+          "n_steps_dataset": {
+            "n": 3,
+            "missing": 0,
+            "min": 53,
+            "max": 70
+          }
+        },
+        "negative": {
+          "duplicate_terminal_rate": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "terminal_error_rate": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "any_verification": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "editor_after_last_verification": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "verification_commands": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          },
+          "n_steps_dataset": {
+            "n": 0,
+            "missing": 0,
+            "min": null,
+            "max": null
+          }
+        }
+      },
+      "per_run": [
+        {
+          "sample": "1",
+          "patch_sha256": "ea1dbe72023645b09c6213b43535323a2c19c19f1bcad12fbfec457e8da2597d",
+          "y": 1,
+          "duplicate_terminal_rate": 0.285714285714,
+          "terminal_error_rate": 0.142857142857,
+          "any_verification": 1,
+          "editor_after_last_verification": 4,
+          "verification_commands": 2,
+          "terminal_calls": 42,
+          "n_steps_dataset": 59
+        },
+        {
+          "sample": "2",
+          "patch_sha256": "35eee7ccc44049f134e6f5ef52e1e1939c51d69e968b1de579c01489a68aa7ea",
+          "y": 1,
+          "duplicate_terminal_rate": 0.181818181818,
+          "terminal_error_rate": 0.159090909091,
+          "any_verification": 1,
+          "editor_after_last_verification": 9,
+          "verification_commands": 1,
+          "terminal_calls": 44,
+          "n_steps_dataset": 70
+        },
+        {
+          "sample": "3",
+          "patch_sha256": "6a26a1e7bb9841c324a50e8f34f414270c936ecb13f28c6b65b52bb463caf5e3",
+          "y": 1,
+          "duplicate_terminal_rate": 0.166666666667,
+          "terminal_error_rate": 0.238095238095,
+          "any_verification": 1,
+          "editor_after_last_verification": 3,
+          "verification_commands": 1,
+          "terminal_calls": 42,
+          "n_steps_dataset": 53
+        }
+      ]
+    }
+  ],
+  "indicators": {
+    "duplicate_terminal_rate": {
+      "n_runs": 162,
+      "raw_run_auroc": 0.48947,
+      "task_macro": {
+        "task_macro_auc": 0.522321,
+        "included_tasks": 60,
+        "positive_tasks": 4,
+        "discordant_tasks_excluded": 1
+      },
+      "within_project": {
+        "auroc": 0.390215,
+        "comparable_pairs": 419,
+        "projects_with_both_classes": 3
+      },
+      "leave_one_positive_task_out": {
+        "positive_task_omissions": 5,
+        "valid_auroc_values": 5,
+        "min_auroc": 0.382353,
+        "max_auroc": 0.619826
+      },
+      "raw_pair_counts": {
+        "pairs": 1377,
+        "wins": 664,
+        "ties": 20,
+        "losses": 693,
+        "auroc": 0.48946986201888165
+      },
+      "within_project_pair_counts": {
+        "pairs": 419,
+        "wins": 161,
+        "ties": 5,
+        "losses": 253,
+        "auroc": 0.3902147971360382
+      },
+      "same_task_pair_counts": {
+        "pairs": 2,
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "auroc": 0.5
+      },
+      "same_task_pair_fraction": 0.0014524328249818446,
+      "leave_one_task_details": [
+        {
+          "omitted_task": "django__django-11999",
+          "removed_positive": 1,
+          "removed_negative": 2,
+          "pairs": 1208,
+          "wins": 589,
+          "ties": 17,
+          "losses": 602,
+          "auroc": 0.49461920529801323
+        },
+        {
+          "omitted_task": "django__django-14311",
+          "removed_positive": 3,
+          "removed_negative": 0,
+          "pairs": 918,
+          "wins": 561,
+          "ties": 16,
+          "losses": 341,
+          "auroc": 0.6198257080610022
+        },
+        {
+          "omitted_task": "django__django-14999",
+          "removed_positive": 1,
+          "removed_negative": 0,
+          "pairs": 1224,
+          "wins": 587,
+          "ties": 19,
+          "losses": 618,
+          "auroc": 0.48733660130718953
+        },
+        {
+          "omitted_task": "matplotlib__matplotlib-25775",
+          "removed_positive": 1,
+          "removed_negative": 0,
+          "pairs": 1224,
+          "wins": 562,
+          "ties": 20,
+          "losses": 642,
+          "auroc": 0.4673202614379085
+        },
+        {
+          "omitted_task": "sympy__sympy-15599",
+          "removed_positive": 3,
+          "removed_negative": 0,
+          "pairs": 918,
+          "wins": 347,
+          "ties": 8,
+          "losses": 563,
+          "auroc": 0.38235294117647056
+        }
+      ],
+      "macro_pair_counts": {
+        "pairs": 224,
+        "wins": 117,
+        "ties": 0,
+        "losses": 107,
+        "auroc": 0.5223214285714286
+      },
+      "excluded_mixed_tasks": [
+        "django__django-11999"
+      ]
+    },
+    "terminal_error_rate": {
+      "n_runs": 162,
+      "raw_run_auroc": 0.598765,
+      "task_macro": {
+        "task_macro_auc": 0.71875,
+        "included_tasks": 60,
+        "positive_tasks": 4,
+        "discordant_tasks_excluded": 1
+      },
+      "within_project": {
+        "auroc": 0.616945,
+        "comparable_pairs": 419,
+        "projects_with_both_classes": 3
+      },
+      "leave_one_positive_task_out": {
+        "positive_task_omissions": 5,
+        "valid_auroc_values": 5,
+        "min_auroc": 0.563181,
+        "max_auroc": 0.643791
+      },
+      "raw_pair_counts": {
+        "pairs": 1377,
+        "wins": 817,
+        "ties": 15,
+        "losses": 545,
+        "auroc": 0.5987654320987654
+      },
+      "within_project_pair_counts": {
+        "pairs": 419,
+        "wins": 256,
+        "ties": 5,
+        "losses": 158,
+        "auroc": 0.616945107398568
+      },
+      "same_task_pair_counts": {
+        "pairs": 2,
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "auroc": 0.5
+      },
+      "same_task_pair_fraction": 0.0014524328249818446,
+      "leave_one_task_details": [
+        {
+          "omitted_task": "django__django-11999",
+          "removed_positive": 1,
+          "removed_negative": 2,
+          "pairs": 1208,
+          "wins": 767,
+          "ties": 14,
+          "losses": 427,
+          "auroc": 0.640728476821192
+        },
+        {
+          "omitted_task": "django__django-14311",
+          "removed_positive": 3,
+          "removed_negative": 0,
+          "pairs": 918,
+          "wins": 513,
+          "ties": 8,
+          "losses": 397,
+          "auroc": 0.5631808278867102
+        },
+        {
+          "omitted_task": "django__django-14999",
+          "removed_positive": 1,
+          "removed_negative": 0,
+          "pairs": 1224,
+          "wins": 697,
+          "ties": 14,
+          "losses": 513,
+          "auroc": 0.5751633986928104
+        },
+        {
+          "omitted_task": "matplotlib__matplotlib-25775",
+          "removed_positive": 1,
+          "removed_negative": 0,
+          "pairs": 1224,
+          "wins": 691,
+          "ties": 14,
+          "losses": 519,
+          "auroc": 0.5702614379084967
+        },
+        {
+          "omitted_task": "sympy__sympy-15599",
+          "removed_positive": 3,
+          "removed_negative": 0,
+          "pairs": 918,
+          "wins": 586,
+          "ties": 10,
+          "losses": 322,
+          "auroc": 0.6437908496732027
+        }
+      ],
+      "macro_pair_counts": {
+        "pairs": 224,
+        "wins": 161,
+        "ties": 0,
+        "losses": 63,
+        "auroc": 0.71875
+      },
+      "excluded_mixed_tasks": [
+        "django__django-11999"
+      ]
+    },
+    "any_verification": {
+      "n_runs": 162,
+      "raw_run_auroc": 0.480392,
+      "task_macro": {
+        "task_macro_auc": 0.464286,
+        "included_tasks": 60,
+        "positive_tasks": 4,
+        "discordant_tasks_excluded": 1
+      },
+      "within_project": {
+        "auroc": 0.47852,
+        "comparable_pairs": 419,
+        "projects_with_both_classes": 3
+      },
+      "leave_one_positive_task_out": {
+        "positive_task_omissions": 5,
+        "valid_auroc_values": 5,
+        "min_auroc": 0.480132,
+        "max_auroc": 0.480392
+      },
+      "raw_pair_counts": {
+        "pairs": 1377,
+        "wins": 0,
+        "ties": 1323,
+        "losses": 54,
+        "auroc": 0.4803921568627451
+      },
+      "within_project_pair_counts": {
+        "pairs": 419,
+        "wins": 0,
+        "ties": 401,
+        "losses": 18,
+        "auroc": 0.4785202863961814
+      },
+      "same_task_pair_counts": {
+        "pairs": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "auroc": 0.5
+      },
+      "same_task_pair_fraction": 0.0014524328249818446,
+      "leave_one_task_details": [
+        {
+          "omitted_task": "django__django-11999",
+          "removed_positive": 1,
+          "removed_negative": 2,
+          "pairs": 1208,
+          "wins": 0,
+          "ties": 1160,
+          "losses": 48,
+          "auroc": 0.48013245033112584
+        },
+        {
+          "omitted_task": "django__django-14311",
+          "removed_positive": 3,
+          "removed_negative": 0,
+          "pairs": 918,
+          "wins": 0,
+          "ties": 882,
+          "losses": 36,
+          "auroc": 0.4803921568627451
+        },
+        {
+          "omitted_task": "django__django-14999",
+          "removed_positive": 1,
+          "removed_negative": 0,
+          "pairs": 1224,
+          "wins": 0,
+          "ties": 1176,
+          "losses": 48,
+          "auroc": 0.4803921568627451
+        },
+        {
+          "omitted_task": "matplotlib__matplotlib-25775",
+          "removed_positive": 1,
+          "removed_negative": 0,
+          "pairs": 1224,
+          "wins": 0,
+          "ties": 1176,
+          "losses": 48,
+          "auroc": 0.4803921568627451
+        },
+        {
+          "omitted_task": "sympy__sympy-15599",
+          "removed_positive": 3,
+          "removed_negative": 0,
+          "pairs": 918,
+          "wins": 0,
+          "ties": 882,
+          "losses": 36,
+          "auroc": 0.4803921568627451
+        }
+      ],
+      "macro_pair_counts": {
+        "pairs": 224,
+        "wins": 0,
+        "ties": 208,
+        "losses": 16,
+        "auroc": 0.4642857142857143
+      },
+      "excluded_mixed_tasks": [
+        "django__django-11999"
+      ]
+    },
+    "editor_after_last_verification": {
+      "n_runs": 156,
+      "raw_run_auroc": 0.434996,
+      "task_macro": {
+        "task_macro_auc": 0.299107,
+        "included_tasks": 60,
+        "positive_tasks": 4,
+        "discordant_tasks_excluded": 1
+      },
+      "within_project": {
+        "auroc": 0.286783,
+        "comparable_pairs": 401,
+        "projects_with_both_classes": 3
+      },
+      "leave_one_positive_task_out": {
+        "positive_task_omissions": 5,
+        "valid_auroc_values": 5,
+        "min_auroc": 0.223923,
+        "max_auroc": 0.518707
+      },
+      "raw_pair_counts": {
+        "pairs": 1323,
+        "wins": 417,
+        "ties": 317,
+        "losses": 589,
+        "auroc": 0.4349962207105064
+      },
+      "within_project_pair_counts": {
+        "pairs": 401,
+        "wins": 61,
+        "ties": 108,
+        "losses": 232,
+        "auroc": 0.286783042394015
+      },
+      "same_task_pair_counts": {
+        "pairs": 2,
+        "wins": 0,
+        "ties": 0,
+        "losses": 2,
+        "auroc": 0
+      },
+      "same_task_pair_fraction": 0.0015117157974300832,
+      "leave_one_task_details": [
+        {
+          "omitted_task": "django__django-11999",
+          "removed_positive": 1,
+          "removed_negative": 2,
+          "pairs": 1160,
+          "wins": 413,
+          "ties": 263,
+          "losses": 484,
+          "auroc": 0.4693965517241379
+        },
+        {
+          "omitted_task": "django__django-14311",
+          "removed_positive": 3,
+          "removed_negative": 0,
+          "pairs": 882,
+          "wins": 364,
+          "ties": 187,
+          "losses": 331,
+          "auroc": 0.5187074829931972
+        },
+        {
+          "omitted_task": "django__django-14999",
+          "removed_positive": 1,
+          "removed_negative": 0,
+          "pairs": 1176,
+          "wins": 417,
+          "ties": 264,
+          "losses": 495,
+          "auroc": 0.46683673469387754
+        },
+        {
+          "omitted_task": "matplotlib__matplotlib-25775",
+          "removed_positive": 1,
+          "removed_negative": 0,
+          "pairs": 1176,
+          "wins": 417,
+          "ties": 264,
+          "losses": 495,
+          "auroc": 0.46683673469387754
+        },
+        {
+          "omitted_task": "sympy__sympy-15599",
+          "removed_positive": 3,
+          "removed_negative": 0,
+          "pairs": 882,
+          "wins": 53,
+          "ties": 289,
+          "losses": 540,
+          "auroc": 0.22392290249433106
+        }
+      ],
+      "macro_pair_counts": {
+        "pairs": 224,
+        "wins": 60,
+        "ties": 14,
+        "losses": 150,
+        "auroc": 0.29910714285714285
+      },
+      "excluded_mixed_tasks": [
+        "django__django-11999"
+      ]
+    }
+  },
+  "limitations": "Descriptive post-hoc, no held-out validation or causal attribution. Within-project compares different tasks; only one mixed task supplies same-task pairs."
+}

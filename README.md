@@ -42,7 +42,8 @@ The conservative analysis is inconclusive: the primary interval spans 0.5, and o
 | [Methodology](docs/METHODOLOGY.md) | Population, exact patch matching, indicators, label policy and analysis design |
 | [Reproducibility](docs/REPRODUCIBILITY.md) | Pinned inputs, checks, computing environment and evidence boundaries |
 | [Results](results/) | Archived run outcomes, validity reviews, AUROC JSON and qualitative audit |
-| [Supervisor diagnostic extension (2026-11-23)](results/2026-11-23/) | Post-hoc bootstrap/tie diagnostics, borderline-case sensitivity, task summaries and 31-case evidence profiles |
+| [Supplementary diagnostics (2026-11-23)](results/2026-11-23/) | Post-hoc bootstrap/tie diagnostics, borderline-case sensitivity, task summaries and 31-case evidence profiles |
+| [Versioned scientific diagnostics (2026-12-04)](results/2026-12-04/) | Technical verification, sensitivity corrections, task/policy diagnostics, raw evidence audit and reproducibility scripts |
 | [Code](scripts/) | Evaluation, extraction, statistical analysis and audit scripts |
 | [Tests](tests/) | Parser and pipeline unit tests |
 | [Workflows](.github/workflows/) | Docker evaluation, source-audit CI and read-only manuscript compilation |
@@ -51,7 +52,7 @@ The original frozen [indicator specification](docs/STEP8_FROZEN_INDICATORS_v1.md
 
 ## Limitations
 
-The research author retrospectively confirms personally making the 31 original classifications, with AI assistance limited to CSV preparation (author report, 2026-12-04). See the [versioned author provenance and limitations](results/2026-12-04/AUTHOR_ADJUDICATION_PROVENANCE_v1.md) and [case ledger](results/2026-12-04/STEP6_FAIL_REVIEW_31_AUTHOR_CONFIRMED_v2.csv). This is not independently verified human ground truth; no inter-rater reliability is established and no labels have changed.
+The research author retrospectively confirms personally making the 31 original classifications, with AI assistance limited to CSV preparation (author report, 2026-12-04). See the [versioned author provenance](results/2026-12-04/AUTHOR_ADJUDICATION_PROVENANCE_v1.md), [case ledger](results/2026-12-04/STEP6_FAIL_REVIEW_31_AUTHOR_CONFIRMED_v2.csv) and [single-author scope and limitations](results/2026-12-04/ADJUDICATION_SCOPE_v1.md). No independent human validation or inter-rater reliability is established; no labels have changed.
 
 The 31 original runner FAILs were reviewed against documentary evidence: **9 issue-aligned**, **4 invalid-test**, **2 environment-sensitive**, and **16 unresolved**; these are **not** human gold labels. Fourteen original outcomes remain UNVERIFIED. The conservative analysis has only five distinct positive tasks, repeated runs share tasks, and task difficulty, PASS-only selection, a single agent/model source and incomplete external validation limit generalization. A task-aware confidence interval does not eliminate these threats. The original raw result ZIPs are not all publicly republished, and later controlled test rechecks were not identical historical Docker reruns.
 

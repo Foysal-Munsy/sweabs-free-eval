@@ -1,0 +1,1708 @@
+{
+  "source_commit": "a80b826356ec3545e5436dcb7750030aff2ab606",
+  "exact_join_rows": 198,
+  "archived_auroc_checks": 16,
+  "shared_primary_runs": 162,
+  "shared_observed_negative_runs": 153,
+  "shared_primary_positive_runs": 9,
+  "policies": {
+    "primary_y": {
+      "eligible_runs": 162,
+      "fail_runs": 9,
+      "pass_runs": 153,
+      "excluded_runs": 36,
+      "unique_tasks": 61,
+      "fail_tasks": 5,
+      "discordant_tasks": 1,
+      "positive_task_ids": [
+        "django__django-11999",
+        "django__django-14311",
+        "django__django-14999",
+        "matplotlib__matplotlib-25775",
+        "sympy__sympy-15599"
+      ],
+      "negative_task_ids": [
+        "astropy__astropy-12907",
+        "astropy__astropy-13236",
+        "astropy__astropy-14309",
+        "astropy__astropy-14995",
+        "django__django-11095",
+        "django__django-11133",
+        "django__django-11333",
+        "django__django-11603",
+        "django__django-11999",
+        "django__django-12050",
+        "django__django-12143",
+        "django__django-12155",
+        "django__django-12209",
+        "django__django-12262",
+        "django__django-12276",
+        "django__django-12663",
+        "django__django-12713",
+        "django__django-12858",
+        "django__django-13023",
+        "django__django-13158",
+        "django__django-13279",
+        "django__django-13670",
+        "django__django-13820",
+        "django__django-14404",
+        "django__django-14915",
+        "django__django-15128",
+        "django__django-15278",
+        "django__django-15499",
+        "django__django-16661",
+        "matplotlib__matplotlib-25311",
+        "matplotlib__matplotlib-25332",
+        "psf__requests-1142",
+        "pydata__xarray-4075",
+        "pydata__xarray-6599",
+        "pylint-dev__pylint-4970",
+        "pytest-dev__pytest-5262",
+        "pytest-dev__pytest-5631",
+        "pytest-dev__pytest-5809",
+        "pytest-dev__pytest-7236",
+        "pytest-dev__pytest-7982",
+        "scikit-learn__scikit-learn-11310",
+        "scikit-learn__scikit-learn-12973",
+        "scikit-learn__scikit-learn-13439",
+        "scikit-learn__scikit-learn-13496",
+        "scikit-learn__scikit-learn-14983",
+        "sphinx-doc__sphinx-10466",
+        "sphinx-doc__sphinx-9258",
+        "sphinx-doc__sphinx-9281",
+        "sympy__sympy-13091",
+        "sympy__sympy-15809",
+        "sympy__sympy-18211",
+        "sympy__sympy-19783",
+        "sympy__sympy-21847",
+        "sympy__sympy-23534",
+        "sympy__sympy-24066",
+        "sympy__sympy-24213",
+        "sympy__sympy-24539"
+      ],
+      "mixed_tasks": [
+        "django__django-11999"
+      ],
+      "positive_projects": [
+        "django",
+        "matplotlib",
+        "sympy"
+      ],
+      "negative_projects": [
+        "astropy",
+        "django",
+        "matplotlib",
+        "psf",
+        "pydata",
+        "pylint-dev",
+        "pytest-dev",
+        "scikit-learn",
+        "sphinx-doc",
+        "sympy"
+      ],
+      "positive_task_counts": {
+        "django__django-11999": 1,
+        "django__django-14311": 3,
+        "django__django-14999": 1,
+        "matplotlib__matplotlib-25775": 1,
+        "sympy__sympy-15599": 3
+      }
+    },
+    "noninvalid_sensitivity_y": {
+      "eligible_runs": 180,
+      "fail_runs": 27,
+      "pass_runs": 153,
+      "excluded_runs": 18,
+      "unique_tasks": 67,
+      "fail_tasks": 13,
+      "discordant_tasks": 3,
+      "positive_task_ids": [
+        "django__django-10097",
+        "django__django-11206",
+        "django__django-11999",
+        "django__django-12273",
+        "django__django-12304",
+        "django__django-14311",
+        "django__django-14999",
+        "django__django-15252",
+        "django__django-15916",
+        "django__django-16661",
+        "matplotlib__matplotlib-25775",
+        "sympy__sympy-15599",
+        "sympy__sympy-24066"
+      ],
+      "negative_task_ids": [
+        "astropy__astropy-12907",
+        "astropy__astropy-13236",
+        "astropy__astropy-14309",
+        "astropy__astropy-14995",
+        "django__django-11095",
+        "django__django-11133",
+        "django__django-11333",
+        "django__django-11603",
+        "django__django-11999",
+        "django__django-12050",
+        "django__django-12143",
+        "django__django-12155",
+        "django__django-12209",
+        "django__django-12262",
+        "django__django-12276",
+        "django__django-12663",
+        "django__django-12713",
+        "django__django-12858",
+        "django__django-13023",
+        "django__django-13158",
+        "django__django-13279",
+        "django__django-13670",
+        "django__django-13820",
+        "django__django-14404",
+        "django__django-14915",
+        "django__django-15128",
+        "django__django-15278",
+        "django__django-15499",
+        "django__django-16661",
+        "matplotlib__matplotlib-25311",
+        "matplotlib__matplotlib-25332",
+        "psf__requests-1142",
+        "pydata__xarray-4075",
+        "pydata__xarray-6599",
+        "pylint-dev__pylint-4970",
+        "pytest-dev__pytest-5262",
+        "pytest-dev__pytest-5631",
+        "pytest-dev__pytest-5809",
+        "pytest-dev__pytest-7236",
+        "pytest-dev__pytest-7982",
+        "scikit-learn__scikit-learn-11310",
+        "scikit-learn__scikit-learn-12973",
+        "scikit-learn__scikit-learn-13439",
+        "scikit-learn__scikit-learn-13496",
+        "scikit-learn__scikit-learn-14983",
+        "sphinx-doc__sphinx-10466",
+        "sphinx-doc__sphinx-9258",
+        "sphinx-doc__sphinx-9281",
+        "sympy__sympy-13091",
+        "sympy__sympy-15809",
+        "sympy__sympy-18211",
+        "sympy__sympy-19783",
+        "sympy__sympy-21847",
+        "sympy__sympy-23534",
+        "sympy__sympy-24066",
+        "sympy__sympy-24213",
+        "sympy__sympy-24539"
+      ],
+      "mixed_tasks": [
+        "django__django-11999",
+        "django__django-16661",
+        "sympy__sympy-24066"
+      ],
+      "positive_projects": [
+        "django",
+        "matplotlib",
+        "sympy"
+      ],
+      "negative_projects": [
+        "astropy",
+        "django",
+        "matplotlib",
+        "psf",
+        "pydata",
+        "pylint-dev",
+        "pytest-dev",
+        "scikit-learn",
+        "sphinx-doc",
+        "sympy"
+      ],
+      "positive_task_counts": {
+        "django__django-10097": 2,
+        "django__django-11206": 1,
+        "django__django-11999": 1,
+        "django__django-12273": 3,
+        "django__django-12304": 3,
+        "django__django-14311": 3,
+        "django__django-14999": 3,
+        "django__django-15252": 1,
+        "django__django-15916": 2,
+        "django__django-16661": 2,
+        "matplotlib__matplotlib-25775": 1,
+        "sympy__sympy-15599": 3,
+        "sympy__sympy-24066": 2
+      }
+    },
+    "runner_only_sensitivity_y": {
+      "eligible_runs": 184,
+      "fail_runs": 31,
+      "pass_runs": 153,
+      "excluded_runs": 14,
+      "unique_tasks": 69,
+      "fail_tasks": 15,
+      "discordant_tasks": 3,
+      "positive_task_ids": [
+        "django__django-10097",
+        "django__django-11206",
+        "django__django-11848",
+        "django__django-11999",
+        "django__django-12273",
+        "django__django-12304",
+        "django__django-14311",
+        "django__django-14999",
+        "django__django-15252",
+        "django__django-15916",
+        "django__django-16661",
+        "matplotlib__matplotlib-25775",
+        "sympy__sympy-13877",
+        "sympy__sympy-15599",
+        "sympy__sympy-24066"
+      ],
+      "negative_task_ids": [
+        "astropy__astropy-12907",
+        "astropy__astropy-13236",
+        "astropy__astropy-14309",
+        "astropy__astropy-14995",
+        "django__django-11095",
+        "django__django-11133",
+        "django__django-11333",
+        "django__django-11603",
+        "django__django-11999",
+        "django__django-12050",
+        "django__django-12143",
+        "django__django-12155",
+        "django__django-12209",
+        "django__django-12262",
+        "django__django-12276",
+        "django__django-12663",
+        "django__django-12713",
+        "django__django-12858",
+        "django__django-13023",
+        "django__django-13158",
+        "django__django-13279",
+        "django__django-13670",
+        "django__django-13820",
+        "django__django-14404",
+        "django__django-14915",
+        "django__django-15128",
+        "django__django-15278",
+        "django__django-15499",
+        "django__django-16661",
+        "matplotlib__matplotlib-25311",
+        "matplotlib__matplotlib-25332",
+        "psf__requests-1142",
+        "pydata__xarray-4075",
+        "pydata__xarray-6599",
+        "pylint-dev__pylint-4970",
+        "pytest-dev__pytest-5262",
+        "pytest-dev__pytest-5631",
+        "pytest-dev__pytest-5809",
+        "pytest-dev__pytest-7236",
+        "pytest-dev__pytest-7982",
+        "scikit-learn__scikit-learn-11310",
+        "scikit-learn__scikit-learn-12973",
+        "scikit-learn__scikit-learn-13439",
+        "scikit-learn__scikit-learn-13496",
+        "scikit-learn__scikit-learn-14983",
+        "sphinx-doc__sphinx-10466",
+        "sphinx-doc__sphinx-9258",
+        "sphinx-doc__sphinx-9281",
+        "sympy__sympy-13091",
+        "sympy__sympy-15809",
+        "sympy__sympy-18211",
+        "sympy__sympy-19783",
+        "sympy__sympy-21847",
+        "sympy__sympy-23534",
+        "sympy__sympy-24066",
+        "sympy__sympy-24213",
+        "sympy__sympy-24539"
+      ],
+      "mixed_tasks": [
+        "django__django-11999",
+        "django__django-16661",
+        "sympy__sympy-24066"
+      ],
+      "positive_projects": [
+        "django",
+        "matplotlib",
+        "sympy"
+      ],
+      "negative_projects": [
+        "astropy",
+        "django",
+        "matplotlib",
+        "psf",
+        "pydata",
+        "pylint-dev",
+        "pytest-dev",
+        "scikit-learn",
+        "sphinx-doc",
+        "sympy"
+      ],
+      "positive_task_counts": {
+        "django__django-10097": 2,
+        "django__django-11206": 1,
+        "django__django-11848": 3,
+        "django__django-11999": 1,
+        "django__django-12273": 3,
+        "django__django-12304": 3,
+        "django__django-14311": 3,
+        "django__django-14999": 3,
+        "django__django-15252": 1,
+        "django__django-15916": 2,
+        "django__django-16661": 2,
+        "matplotlib__matplotlib-25775": 1,
+        "sympy__sympy-13877": 1,
+        "sympy__sympy-15599": 3,
+        "sympy__sympy-24066": 2
+      }
+    },
+    "skipped_as_pass_scenario_y": {
+      "eligible_runs": 171,
+      "fail_runs": 9,
+      "pass_runs": 162,
+      "excluded_runs": 27,
+      "unique_tasks": 64,
+      "fail_tasks": 5,
+      "discordant_tasks": 1,
+      "positive_task_ids": [
+        "django__django-11999",
+        "django__django-14311",
+        "django__django-14999",
+        "matplotlib__matplotlib-25775",
+        "sympy__sympy-15599"
+      ],
+      "negative_task_ids": [
+        "astropy__astropy-12907",
+        "astropy__astropy-13236",
+        "astropy__astropy-14309",
+        "astropy__astropy-14995",
+        "django__django-11095",
+        "django__django-11133",
+        "django__django-11333",
+        "django__django-11603",
+        "django__django-11999",
+        "django__django-12039",
+        "django__django-12050",
+        "django__django-12143",
+        "django__django-12155",
+        "django__django-12209",
+        "django__django-12262",
+        "django__django-12276",
+        "django__django-12663",
+        "django__django-12713",
+        "django__django-12858",
+        "django__django-13023",
+        "django__django-13158",
+        "django__django-13279",
+        "django__django-13670",
+        "django__django-13820",
+        "django__django-14404",
+        "django__django-14434",
+        "django__django-14915",
+        "django__django-15128",
+        "django__django-15278",
+        "django__django-15499",
+        "django__django-15503",
+        "django__django-16661",
+        "matplotlib__matplotlib-25311",
+        "matplotlib__matplotlib-25332",
+        "psf__requests-1142",
+        "pydata__xarray-4075",
+        "pydata__xarray-6599",
+        "pylint-dev__pylint-4970",
+        "pytest-dev__pytest-5262",
+        "pytest-dev__pytest-5631",
+        "pytest-dev__pytest-5809",
+        "pytest-dev__pytest-7236",
+        "pytest-dev__pytest-7982",
+        "scikit-learn__scikit-learn-11310",
+        "scikit-learn__scikit-learn-12973",
+        "scikit-learn__scikit-learn-13439",
+        "scikit-learn__scikit-learn-13496",
+        "scikit-learn__scikit-learn-14983",
+        "sphinx-doc__sphinx-10466",
+        "sphinx-doc__sphinx-9258",
+        "sphinx-doc__sphinx-9281",
+        "sympy__sympy-13091",
+        "sympy__sympy-15809",
+        "sympy__sympy-18211",
+        "sympy__sympy-19783",
+        "sympy__sympy-21847",
+        "sympy__sympy-23534",
+        "sympy__sympy-24066",
+        "sympy__sympy-24213",
+        "sympy__sympy-24539"
+      ],
+      "mixed_tasks": [
+        "django__django-11999"
+      ],
+      "positive_projects": [
+        "django",
+        "matplotlib",
+        "sympy"
+      ],
+      "negative_projects": [
+        "astropy",
+        "django",
+        "matplotlib",
+        "psf",
+        "pydata",
+        "pylint-dev",
+        "pytest-dev",
+        "scikit-learn",
+        "sphinx-doc",
+        "sympy"
+      ],
+      "positive_task_counts": {
+        "django__django-11999": 1,
+        "django__django-14311": 3,
+        "django__django-14999": 1,
+        "matplotlib__matplotlib-25775": 1,
+        "sympy__sympy-15599": 3
+      }
+    }
+  },
+  "added_groups": {
+    "unresolved": {
+      "runs": 16,
+      "status_counts": {
+        "unresolved": 16
+      },
+      "tasks": [
+        "django__django-10097",
+        "django__django-11206",
+        "django__django-12273",
+        "django__django-12304",
+        "django__django-14999",
+        "django__django-15252",
+        "django__django-16661",
+        "sympy__sympy-24066"
+      ],
+      "task_ids_not_primary_positive": [
+        "django__django-10097",
+        "django__django-11206",
+        "django__django-12273",
+        "django__django-12304",
+        "django__django-15252",
+        "django__django-16661",
+        "sympy__sympy-24066"
+      ],
+      "new_eligible_tasks_relative_to_primary": [
+        "django__django-10097",
+        "django__django-11206",
+        "django__django-12273",
+        "django__django-12304",
+        "django__django-15252"
+      ],
+      "runs_on_primary_positive_tasks": 2,
+      "runs_on_other_tasks": 14,
+      "identities": [
+        {
+          "sample": "1",
+          "instance_id": "django__django-11206",
+          "patch_sha256": "f1b691b3a97fc05ac5b9ae7cc4016aa830e3adf7a76f1077b8e44044363c2ac0",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "1",
+          "instance_id": "django__django-12273",
+          "patch_sha256": "f1a7fd16a36fcf722779f80ebd504421e80d99c995225be6fccede80e72bbbfc",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "1",
+          "instance_id": "django__django-12304",
+          "patch_sha256": "c4e8dce0c3ee2c2d4f2073bcf2477eff3da5f618e9027109550d83753f0318b4",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "1",
+          "instance_id": "django__django-16661",
+          "patch_sha256": "896f32ed72e6e5a84f9df65ee3ae9cfe1dea4ef6417aa93810d57af8855d5180",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "1",
+          "instance_id": "sympy__sympy-24066",
+          "patch_sha256": "59ac410b0677e7e1f681575b4d58c115ab8978c2e089946511cf69ab8f9a122b",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "2",
+          "instance_id": "django__django-10097",
+          "patch_sha256": "310c12410ce1dc7455f2145c41f3b7ca50bc20d3fd16ecc20c215e20a44be8b7",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "2",
+          "instance_id": "django__django-12273",
+          "patch_sha256": "79ee2d9eceb73d213d5a96a1c9b4be1758ee20ed12ff83740a53bfe5f8a7f8d6",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "2",
+          "instance_id": "django__django-12304",
+          "patch_sha256": "853e01ebfff9574364377a992a3aa06610d3fa60f45256ea038bd6692c7cc28d",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "2",
+          "instance_id": "django__django-14999",
+          "patch_sha256": "b11fcd0c1d5df1a65adfff4481f392c1dadcf6a049f0d8de9956eb13c8930164",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "2",
+          "instance_id": "django__django-15252",
+          "patch_sha256": "91f870ceb1098aee91db80f867b881f35bd5a2c3dbdc6e3bbce15dbc186f0d5c",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "2",
+          "instance_id": "sympy__sympy-24066",
+          "patch_sha256": "483169c41bc366ef3cf04431dcf0ea0fea03b2107c415766bcbcff8a70ed5759",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-10097",
+          "patch_sha256": "1a48d6c688e8ad002eb41aad66af7e64ea0feef9ef8298d8535357c160b960aa",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-12273",
+          "patch_sha256": "50e261468909b9be0761631617b2f625c74567a5547995ead24fed94a0281261",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-12304",
+          "patch_sha256": "1a0da368e294f77582ebf9ab81941972b069754595db537d183554c0f326b04d",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-14999",
+          "patch_sha256": "57729293ca6477422254211d5d5962d95f6bd8ee35a4318e325eb5244266327e",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-16661",
+          "patch_sha256": "a7d8966d62fb7c3e0cc8960211a0c293ddf79a43551196281eadf8f43bbfbac0",
+          "raw_outcome": "FAIL",
+          "review": "unresolved",
+          "triage": ""
+        }
+      ]
+    },
+    "environment_sensitive": {
+      "runs": 2,
+      "status_counts": {
+        "environment_sensitive": 2
+      },
+      "tasks": [
+        "django__django-15916"
+      ],
+      "task_ids_not_primary_positive": [
+        "django__django-15916"
+      ],
+      "new_eligible_tasks_relative_to_primary": [
+        "django__django-15916"
+      ],
+      "runs_on_primary_positive_tasks": 0,
+      "runs_on_other_tasks": 2,
+      "identities": [
+        {
+          "sample": "2",
+          "instance_id": "django__django-15916",
+          "patch_sha256": "5614f9fd2100c36f6b588bc62c6dd3ef88978472aca1554d7467387406abab05",
+          "raw_outcome": "FAIL",
+          "review": "environment_sensitive",
+          "triage": ""
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-15916",
+          "patch_sha256": "abc8731eb2ce66a23a59d2cecc97b7d1b78e9bfe436bf30823339cba83669ce3",
+          "raw_outcome": "FAIL",
+          "review": "environment_sensitive",
+          "triage": ""
+        }
+      ]
+    },
+    "invalid_test": {
+      "runs": 4,
+      "status_counts": {
+        "invalid_test": 4
+      },
+      "tasks": [
+        "django__django-11848",
+        "sympy__sympy-13877"
+      ],
+      "task_ids_not_primary_positive": [
+        "django__django-11848",
+        "sympy__sympy-13877"
+      ],
+      "new_eligible_tasks_relative_to_primary": [
+        "django__django-11848",
+        "sympy__sympy-13877"
+      ],
+      "runs_on_primary_positive_tasks": 0,
+      "runs_on_other_tasks": 4,
+      "identities": [
+        {
+          "sample": "1",
+          "instance_id": "django__django-11848",
+          "patch_sha256": "c9669210346bd110928fda85d34aebdef01129f7a383d772fb5590e2a1e3f1c3",
+          "raw_outcome": "FAIL",
+          "review": "invalid_test",
+          "triage": ""
+        },
+        {
+          "sample": "1",
+          "instance_id": "sympy__sympy-13877",
+          "patch_sha256": "37194ca6e441128dd493126a82e5c655636ea8b71e2cb9dc23b83b0aeb804fb9",
+          "raw_outcome": "FAIL",
+          "review": "invalid_test",
+          "triage": ""
+        },
+        {
+          "sample": "2",
+          "instance_id": "django__django-11848",
+          "patch_sha256": "e15c9d642dc1b97f5939f93d74165755792a901f6942707a7f31804ab7673e6b",
+          "raw_outcome": "FAIL",
+          "review": "invalid_test",
+          "triage": ""
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-11848",
+          "patch_sha256": "64e55e1f96a31277e406a207288a537605bb43fbbaaf1c16badc7c37c57038c6",
+          "raw_outcome": "FAIL",
+          "review": "invalid_test",
+          "triage": ""
+        }
+      ]
+    },
+    "skipped_hypothetical_negative": {
+      "runs": 9,
+      "status_counts": {
+        "partial_coverage_skips": 9
+      },
+      "tasks": [
+        "django__django-12039",
+        "django__django-14434",
+        "django__django-15503"
+      ],
+      "task_ids_not_primary_positive": [
+        "django__django-12039",
+        "django__django-14434",
+        "django__django-15503"
+      ],
+      "new_eligible_tasks_relative_to_primary": [
+        "django__django-12039",
+        "django__django-14434",
+        "django__django-15503"
+      ],
+      "runs_on_primary_positive_tasks": 0,
+      "runs_on_other_tasks": 9,
+      "identities": [
+        {
+          "sample": "1",
+          "instance_id": "django__django-12039",
+          "patch_sha256": "13c384a48bed11df0ebfeae126594ab1edd5ec67cca9905e4363150875ee2f60",
+          "raw_outcome": "UNVERIFIED",
+          "review": "",
+          "triage": "partial_coverage_skips"
+        },
+        {
+          "sample": "1",
+          "instance_id": "django__django-14434",
+          "patch_sha256": "6f7fefd14ffc1579c9f58f362521ba473257443a6fac9f18127844e75ff20f7a",
+          "raw_outcome": "UNVERIFIED",
+          "review": "",
+          "triage": "partial_coverage_skips"
+        },
+        {
+          "sample": "1",
+          "instance_id": "django__django-15503",
+          "patch_sha256": "d58fae87e89fcb952bc5b348ccaaea5d6f417fb7983c7fdb4bdde1fcc7e28a74",
+          "raw_outcome": "UNVERIFIED",
+          "review": "",
+          "triage": "partial_coverage_skips"
+        },
+        {
+          "sample": "2",
+          "instance_id": "django__django-12039",
+          "patch_sha256": "fe1d826efc0c3281c514f807709714080b7087d037da4ece719ccb3255632d54",
+          "raw_outcome": "UNVERIFIED",
+          "review": "",
+          "triage": "partial_coverage_skips"
+        },
+        {
+          "sample": "2",
+          "instance_id": "django__django-14434",
+          "patch_sha256": "90412c763f14b060260efdcf65d725bf632fbae15284dac1cf8efc4e36a6ade2",
+          "raw_outcome": "UNVERIFIED",
+          "review": "",
+          "triage": "partial_coverage_skips"
+        },
+        {
+          "sample": "2",
+          "instance_id": "django__django-15503",
+          "patch_sha256": "2cfb3f3f9d78a25414b94bb4ae56e0128816f4a4ae503b40af0f72a42ee2ed83",
+          "raw_outcome": "UNVERIFIED",
+          "review": "",
+          "triage": "partial_coverage_skips"
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-12039",
+          "patch_sha256": "83a47b5bdad5c4be53fc5072410f5805d05107ea175dcec26586cfd5521bcfa7",
+          "raw_outcome": "UNVERIFIED",
+          "review": "",
+          "triage": "partial_coverage_skips"
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-14434",
+          "patch_sha256": "e46ffbef6e5d87531dec12cde13ed70ac7fdc4784c255074e62a1538af68417c",
+          "raw_outcome": "UNVERIFIED",
+          "review": "",
+          "triage": "partial_coverage_skips"
+        },
+        {
+          "sample": "3",
+          "instance_id": "django__django-15503",
+          "patch_sha256": "ef135a08e8340d58b0208e4db34c23ba494239261db1d8e689ac7a407474ea2a",
+          "raw_outcome": "UNVERIFIED",
+          "review": "",
+          "triage": "partial_coverage_skips"
+        }
+      ]
+    }
+  },
+  "indicators": {
+    "duplicate_terminal_rate": {
+      "estimates": {
+        "primary_y": {
+          "positive": 9,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1377,
+          "wins": 664,
+          "ties": 20,
+          "losses": 693,
+          "credit": 674,
+          "auroc": 0.48946986201888165
+        },
+        "noninvalid_sensitivity_y": {
+          "positive": 27,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 4131,
+          "wins": 2963,
+          "ties": 27,
+          "losses": 1141,
+          "credit": 2976.5,
+          "auroc": 0.7205277172597434
+        },
+        "runner_only_sensitivity_y": {
+          "positive": 31,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 4743,
+          "wins": 3344,
+          "ties": 29,
+          "losses": 1370,
+          "credit": 3358.5,
+          "auroc": 0.7080961416824795
+        },
+        "skipped_as_pass_scenario_y": {
+          "positive": 9,
+          "negative": 162,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1458,
+          "wins": 687,
+          "ties": 20,
+          "losses": 751,
+          "credit": 697,
+          "auroc": 0.4780521262002744
+        }
+      },
+      "shared_primary_rows": {
+        "positive": 9,
+        "negative": 153,
+        "missing_positive": 0,
+        "missing_negative": 0,
+        "pairs": 1377,
+        "wins": 664,
+        "ties": 20,
+        "losses": 693,
+        "credit": 674,
+        "auroc": 0.48946986201888165
+      },
+      "added_group_pair_scores": {
+        "unresolved": {
+          "positive": 16,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2448,
+          "wins": 1998,
+          "ties": 7,
+          "losses": 443,
+          "credit": 2001.5,
+          "auroc": 0.8176062091503268
+        },
+        "environment_sensitive": {
+          "positive": 2,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 306,
+          "wins": 301,
+          "ties": 0,
+          "losses": 5,
+          "credit": 301,
+          "auroc": 0.9836601307189542
+        },
+        "invalid_test": {
+          "positive": 4,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 612,
+          "wins": 381,
+          "ties": 2,
+          "losses": 229,
+          "credit": 382,
+          "auroc": 0.6241830065359477
+        },
+        "skipped_hypothetical_negative": {
+          "positive": 9,
+          "negative": 9,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 81,
+          "wins": 23,
+          "ties": 0,
+          "losses": 58,
+          "credit": 23,
+          "auroc": 0.2839506172839506
+        }
+      },
+      "reconstructed": {
+        "noninvalid": {
+          "pairs": 4131,
+          "credit": 2976.5,
+          "auroc": 0.7205277172597434
+        },
+        "runner": {
+          "pairs": 4743,
+          "credit": 3358.5,
+          "auroc": 0.7080961416824795
+        },
+        "optimistic": {
+          "pairs": 1458,
+          "credit": 697,
+          "auroc": 0.4780521262002744
+        }
+      },
+      "delta_contributions": {
+        "primary_to_noninvalid": {
+          "unresolved": 0.19445116867048598,
+          "environment_sensitive": 0.03660668657037574
+        },
+        "noninvalid_to_runner": -0.012431575577263959,
+        "primary_to_skipped": -0.01141773581860728
+      },
+      "noninvalid_added_positive_task_split": {
+        "on_primary_positive_tasks": {
+          "positive": 2,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 306,
+          "wins": 284,
+          "ties": 2,
+          "losses": 20,
+          "credit": 285,
+          "auroc": 0.9313725490196079
+        },
+        "on_other_tasks": {
+          "positive": 16,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2448,
+          "wins": 2015,
+          "ties": 5,
+          "losses": 428,
+          "credit": 2017.5,
+          "auroc": 0.8241421568627451
+        }
+      },
+      "restricted_to_primary_eligible_task_universe": {
+        "primary_y": {
+          "positive": 9,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1377,
+          "wins": 664,
+          "ties": 20,
+          "losses": 693,
+          "credit": 674,
+          "auroc": 0.48946986201888165,
+          "eligible_tasks": 61,
+          "positive_tasks": 5
+        },
+        "noninvalid_sensitivity_y": {
+          "positive": 15,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2295,
+          "wins": 1358,
+          "ties": 26,
+          "losses": 911,
+          "credit": 1371,
+          "auroc": 0.5973856209150327,
+          "eligible_tasks": 61,
+          "positive_tasks": 7
+        },
+        "runner_only_sensitivity_y": {
+          "positive": 15,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2295,
+          "wins": 1358,
+          "ties": 26,
+          "losses": 911,
+          "credit": 1371,
+          "auroc": 0.5973856209150327,
+          "eligible_tasks": 61,
+          "positive_tasks": 7
+        },
+        "skipped_as_pass_scenario_y": {
+          "positive": 9,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1377,
+          "wins": 664,
+          "ties": 20,
+          "losses": 693,
+          "credit": 674,
+          "auroc": 0.48946986201888165,
+          "eligible_tasks": 61,
+          "positive_tasks": 5
+        }
+      }
+    },
+    "terminal_error_rate": {
+      "estimates": {
+        "primary_y": {
+          "positive": 9,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1377,
+          "wins": 817,
+          "ties": 15,
+          "losses": 545,
+          "credit": 824.5,
+          "auroc": 0.5987654320987654
+        },
+        "noninvalid_sensitivity_y": {
+          "positive": 27,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 4131,
+          "wins": 2043,
+          "ties": 28,
+          "losses": 2060,
+          "credit": 2057,
+          "auroc": 0.49794238683127573
+        },
+        "runner_only_sensitivity_y": {
+          "positive": 31,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 4743,
+          "wins": 2247,
+          "ties": 32,
+          "losses": 2464,
+          "credit": 2263,
+          "auroc": 0.477124183006536
+        },
+        "skipped_as_pass_scenario_y": {
+          "positive": 9,
+          "negative": 162,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1458,
+          "wins": 849,
+          "ties": 16,
+          "losses": 593,
+          "credit": 857,
+          "auroc": 0.5877914951989026
+        }
+      },
+      "shared_primary_rows": {
+        "positive": 9,
+        "negative": 153,
+        "missing_positive": 0,
+        "missing_negative": 0,
+        "pairs": 1377,
+        "wins": 817,
+        "ties": 15,
+        "losses": 545,
+        "credit": 824.5,
+        "auroc": 0.5987654320987654
+      },
+      "added_group_pair_scores": {
+        "unresolved": {
+          "positive": 16,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2448,
+          "wins": 1042,
+          "ties": 11,
+          "losses": 1395,
+          "credit": 1047.5,
+          "auroc": 0.4279003267973856
+        },
+        "environment_sensitive": {
+          "positive": 2,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 306,
+          "wins": 184,
+          "ties": 2,
+          "losses": 120,
+          "credit": 185,
+          "auroc": 0.6045751633986928
+        },
+        "invalid_test": {
+          "positive": 4,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 612,
+          "wins": 204,
+          "ties": 4,
+          "losses": 404,
+          "credit": 206,
+          "auroc": 0.3366013071895425
+        },
+        "skipped_hypothetical_negative": {
+          "positive": 9,
+          "negative": 9,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 81,
+          "wins": 32,
+          "ties": 1,
+          "losses": 48,
+          "credit": 32.5,
+          "auroc": 0.4012345679012346
+        }
+      },
+      "reconstructed": {
+        "noninvalid": {
+          "pairs": 4131,
+          "credit": 2057,
+          "auroc": 0.49794238683127573
+        },
+        "runner": {
+          "pairs": 4743,
+          "credit": 2263,
+          "auroc": 0.477124183006536
+        },
+        "optimistic": {
+          "pairs": 1458,
+          "credit": 857,
+          "auroc": 0.5877914951989026
+        }
+      },
+      "delta_contributions": {
+        "primary_to_noninvalid": {
+          "unresolved": -0.101253395734151,
+          "environment_sensitive": 0.00043035046666128484
+        },
+        "noninvalid_to_runner": -0.02081820382473977,
+        "primary_to_skipped": -0.010973936899862825
+      },
+      "noninvalid_added_positive_task_split": {
+        "on_primary_positive_tasks": {
+          "positive": 2,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 306,
+          "wins": 227,
+          "ties": 3,
+          "losses": 76,
+          "credit": 228.5,
+          "auroc": 0.7467320261437909
+        },
+        "on_other_tasks": {
+          "positive": 16,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2448,
+          "wins": 999,
+          "ties": 10,
+          "losses": 1439,
+          "credit": 1004,
+          "auroc": 0.41013071895424835
+        }
+      },
+      "restricted_to_primary_eligible_task_universe": {
+        "primary_y": {
+          "positive": 9,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1377,
+          "wins": 817,
+          "ties": 15,
+          "losses": 545,
+          "credit": 824.5,
+          "auroc": 0.5987654320987654,
+          "eligible_tasks": 61,
+          "positive_tasks": 5
+        },
+        "noninvalid_sensitivity_y": {
+          "positive": 15,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2295,
+          "wins": 1259,
+          "ties": 18,
+          "losses": 1018,
+          "credit": 1268,
+          "auroc": 0.5525054466230936,
+          "eligible_tasks": 61,
+          "positive_tasks": 7
+        },
+        "runner_only_sensitivity_y": {
+          "positive": 15,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2295,
+          "wins": 1259,
+          "ties": 18,
+          "losses": 1018,
+          "credit": 1268,
+          "auroc": 0.5525054466230936,
+          "eligible_tasks": 61,
+          "positive_tasks": 7
+        },
+        "skipped_as_pass_scenario_y": {
+          "positive": 9,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1377,
+          "wins": 817,
+          "ties": 15,
+          "losses": 545,
+          "credit": 824.5,
+          "auroc": 0.5987654320987654,
+          "eligible_tasks": 61,
+          "positive_tasks": 5
+        }
+      }
+    },
+    "any_verification": {
+      "estimates": {
+        "primary_y": {
+          "positive": 9,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1377,
+          "wins": 0,
+          "ties": 1323,
+          "losses": 54,
+          "credit": 661.5,
+          "auroc": 0.4803921568627451
+        },
+        "noninvalid_sensitivity_y": {
+          "positive": 27,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 4131,
+          "wins": 147,
+          "ties": 3828,
+          "losses": 156,
+          "credit": 2061,
+          "auroc": 0.4989106753812636
+        },
+        "runner_only_sensitivity_y": {
+          "positive": 31,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 4743,
+          "wins": 147,
+          "ties": 4416,
+          "losses": 180,
+          "credit": 2355,
+          "auroc": 0.4965211891208096
+        },
+        "skipped_as_pass_scenario_y": {
+          "positive": 9,
+          "negative": 162,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1458,
+          "wins": 0,
+          "ties": 1404,
+          "losses": 54,
+          "credit": 702,
+          "auroc": 0.48148148148148145
+        }
+      },
+      "shared_primary_rows": {
+        "positive": 9,
+        "negative": 153,
+        "missing_positive": 0,
+        "missing_negative": 0,
+        "pairs": 1377,
+        "wins": 0,
+        "ties": 1323,
+        "losses": 54,
+        "credit": 661.5,
+        "auroc": 0.4803921568627451
+      },
+      "added_group_pair_scores": {
+        "unresolved": {
+          "positive": 16,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2448,
+          "wins": 147,
+          "ties": 2211,
+          "losses": 90,
+          "credit": 1252.5,
+          "auroc": 0.5116421568627451
+        },
+        "environment_sensitive": {
+          "positive": 2,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 306,
+          "wins": 0,
+          "ties": 294,
+          "losses": 12,
+          "credit": 147,
+          "auroc": 0.4803921568627451
+        },
+        "invalid_test": {
+          "positive": 4,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 612,
+          "wins": 0,
+          "ties": 588,
+          "losses": 24,
+          "credit": 294,
+          "auroc": 0.4803921568627451
+        },
+        "skipped_hypothetical_negative": {
+          "positive": 9,
+          "negative": 9,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 81,
+          "wins": 0,
+          "ties": 81,
+          "losses": 0,
+          "credit": 40.5,
+          "auroc": 0.5
+        }
+      },
+      "reconstructed": {
+        "noninvalid": {
+          "pairs": 4131,
+          "credit": 2061,
+          "auroc": 0.4989106753812636
+        },
+        "runner": {
+          "pairs": 4743,
+          "credit": 2355,
+          "auroc": 0.4965211891208096
+        },
+        "optimistic": {
+          "pairs": 1458,
+          "credit": 702,
+          "auroc": 0.48148148148148145
+        }
+      },
+      "delta_contributions": {
+        "primary_to_noninvalid": {
+          "unresolved": 0.018518518518518486,
+          "environment_sensitive": 0
+        },
+        "noninvalid_to_runner": -0.0023894862604539988,
+        "primary_to_skipped": 0.0010893246187363827
+      },
+      "noninvalid_added_positive_task_split": {
+        "on_primary_positive_tasks": {
+          "positive": 2,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 306,
+          "wins": 0,
+          "ties": 294,
+          "losses": 12,
+          "credit": 147,
+          "auroc": 0.4803921568627451
+        },
+        "on_other_tasks": {
+          "positive": 16,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2448,
+          "wins": 147,
+          "ties": 2211,
+          "losses": 90,
+          "credit": 1252.5,
+          "auroc": 0.5116421568627451
+        }
+      },
+      "restricted_to_primary_eligible_task_universe": {
+        "primary_y": {
+          "positive": 9,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1377,
+          "wins": 0,
+          "ties": 1323,
+          "losses": 54,
+          "credit": 661.5,
+          "auroc": 0.4803921568627451,
+          "eligible_tasks": 61,
+          "positive_tasks": 5
+        },
+        "noninvalid_sensitivity_y": {
+          "positive": 15,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2295,
+          "wins": 147,
+          "ties": 2064,
+          "losses": 84,
+          "credit": 1179,
+          "auroc": 0.5137254901960784,
+          "eligible_tasks": 61,
+          "positive_tasks": 7
+        },
+        "runner_only_sensitivity_y": {
+          "positive": 15,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 2295,
+          "wins": 147,
+          "ties": 2064,
+          "losses": 84,
+          "credit": 1179,
+          "auroc": 0.5137254901960784,
+          "eligible_tasks": 61,
+          "positive_tasks": 7
+        },
+        "skipped_as_pass_scenario_y": {
+          "positive": 9,
+          "negative": 153,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 1377,
+          "wins": 0,
+          "ties": 1323,
+          "losses": 54,
+          "credit": 661.5,
+          "auroc": 0.4803921568627451,
+          "eligible_tasks": 61,
+          "positive_tasks": 5
+        }
+      }
+    },
+    "editor_after_last_verification": {
+      "estimates": {
+        "primary_y": {
+          "positive": 9,
+          "negative": 147,
+          "missing_positive": 0,
+          "missing_negative": 6,
+          "pairs": 1323,
+          "wins": 417,
+          "ties": 317,
+          "losses": 589,
+          "credit": 575.5,
+          "auroc": 0.4349962207105064
+        },
+        "noninvalid_sensitivity_y": {
+          "positive": 26,
+          "negative": 147,
+          "missing_positive": 1,
+          "missing_negative": 6,
+          "pairs": 3822,
+          "wins": 1061,
+          "ties": 976,
+          "losses": 1785,
+          "credit": 1549,
+          "auroc": 0.40528519099947674
+        },
+        "runner_only_sensitivity_y": {
+          "positive": 30,
+          "negative": 147,
+          "missing_positive": 1,
+          "missing_negative": 6,
+          "pairs": 4410,
+          "wins": 1180,
+          "ties": 1146,
+          "losses": 2084,
+          "credit": 1753,
+          "auroc": 0.3975056689342404
+        },
+        "skipped_as_pass_scenario_y": {
+          "positive": 9,
+          "negative": 156,
+          "missing_positive": 0,
+          "missing_negative": 6,
+          "pairs": 1404,
+          "wins": 450,
+          "ties": 358,
+          "losses": 596,
+          "credit": 629,
+          "auroc": 0.448005698005698
+        }
+      },
+      "shared_primary_rows": {
+        "positive": 9,
+        "negative": 147,
+        "missing_positive": 0,
+        "missing_negative": 6,
+        "pairs": 1323,
+        "wins": 417,
+        "ties": 317,
+        "losses": 589,
+        "credit": 575.5,
+        "auroc": 0.4349962207105064
+      },
+      "added_group_pair_scores": {
+        "unresolved": {
+          "positive": 15,
+          "negative": 147,
+          "missing_positive": 1,
+          "missing_negative": 6,
+          "pairs": 2205,
+          "wins": 514,
+          "ties": 601,
+          "losses": 1090,
+          "credit": 814.5,
+          "auroc": 0.3693877551020408
+        },
+        "environment_sensitive": {
+          "positive": 2,
+          "negative": 147,
+          "missing_positive": 0,
+          "missing_negative": 6,
+          "pairs": 294,
+          "wins": 130,
+          "ties": 58,
+          "losses": 106,
+          "credit": 159,
+          "auroc": 0.5408163265306123
+        },
+        "invalid_test": {
+          "positive": 4,
+          "negative": 147,
+          "missing_positive": 0,
+          "missing_negative": 6,
+          "pairs": 588,
+          "wins": 119,
+          "ties": 170,
+          "losses": 299,
+          "credit": 204,
+          "auroc": 0.3469387755102041
+        },
+        "skipped_hypothetical_negative": {
+          "positive": 9,
+          "negative": 9,
+          "missing_positive": 0,
+          "missing_negative": 0,
+          "pairs": 81,
+          "wins": 33,
+          "ties": 41,
+          "losses": 7,
+          "credit": 53.5,
+          "auroc": 0.6604938271604939
+        }
+      },
+      "reconstructed": {
+        "noninvalid": {
+          "pairs": 3822,
+          "credit": 1549,
+          "auroc": 0.40528519099947674
+        },
+        "runner": {
+          "pairs": 4410,
+          "credit": 1753,
+          "auroc": 0.3975056689342404
+        },
+        "optimistic": {
+          "pairs": 1404,
+          "credit": 629,
+          "auroc": 0.448005698005698
+        }
+      },
+      "delta_contributions": {
+        "primary_to_noninvalid": {
+          "unresolved": -0.037851037851037855,
+          "environment_sensitive": 0.008140008140008145
+        },
+        "noninvalid_to_runner": -0.007779522065236355,
+        "primary_to_skipped": 0.013009477295191585
+      },
+      "noninvalid_added_positive_task_split": {
+        "on_primary_positive_tasks": {
+          "positive": 2,
+          "negative": 147,
+          "missing_positive": 0,
+          "missing_negative": 6,
+          "pairs": 294,
+          "wins": 0,
+          "ties": 106,
+          "losses": 188,
+          "credit": 53,
+          "auroc": 0.18027210884353742
+        },
+        "on_other_tasks": {
+          "positive": 15,
+          "negative": 147,
+          "missing_positive": 1,
+          "missing_negative": 6,
+          "pairs": 2205,
+          "wins": 644,
+          "ties": 553,
+          "losses": 1008,
+          "credit": 920.5,
+          "auroc": 0.4174603174603175
+        }
+      },
+      "restricted_to_primary_eligible_task_universe": {
+        "primary_y": {
+          "positive": 9,
+          "negative": 147,
+          "missing_positive": 0,
+          "missing_negative": 6,
+          "pairs": 1323,
+          "wins": 417,
+          "ties": 317,
+          "losses": 589,
+          "credit": 575.5,
+          "auroc": 0.4349962207105064,
+          "eligible_tasks": 61,
+          "positive_tasks": 5
+        },
+        "noninvalid_sensitivity_y": {
+          "positive": 14,
+          "negative": 147,
+          "missing_positive": 1,
+          "missing_negative": 6,
+          "pairs": 2058,
+          "wins": 613,
+          "ties": 512,
+          "losses": 933,
+          "credit": 869,
+          "auroc": 0.42225461613216714,
+          "eligible_tasks": 61,
+          "positive_tasks": 7
+        },
+        "runner_only_sensitivity_y": {
+          "positive": 14,
+          "negative": 147,
+          "missing_positive": 1,
+          "missing_negative": 6,
+          "pairs": 2058,
+          "wins": 613,
+          "ties": 512,
+          "losses": 933,
+          "credit": 869,
+          "auroc": 0.42225461613216714,
+          "eligible_tasks": 61,
+          "positive_tasks": 7
+        },
+        "skipped_as_pass_scenario_y": {
+          "positive": 9,
+          "negative": 147,
+          "missing_positive": 0,
+          "missing_negative": 6,
+          "pairs": 1323,
+          "wins": 417,
+          "ties": 317,
+          "losses": 589,
+          "credit": 575.5,
+          "auroc": 0.4349962207105064,
+          "eligible_tasks": 61,
+          "positive_tasks": 5
+        }
+      }
+    }
+  },
+  "limitations": "Descriptive pair-weighted mixture decomposition; fixed labels on shared rows, no causal identification of label validity vs task difficulty. Restricted task universe changes positive membership and is not matched causal comparison. Skipped negatives hypothetical, not observed passes."
+}

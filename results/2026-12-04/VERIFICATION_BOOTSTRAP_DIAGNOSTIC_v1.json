@@ -1,0 +1,81 @@
+{
+  "source_commit": "a80b826356ec3545e5436dcb7750030aff2ab606",
+  "exact_join_rows": 198,
+  "primary_tasks": 61,
+  "positive_tasks": 5,
+  "negative": {
+    "n": 153,
+    "absent": 6
+  },
+  "positive": {
+    "n": 9,
+    "absent": 0
+  },
+  "pairs": {
+    "wins": 0,
+    "ties": 1323,
+    "losses": 54,
+    "total": 1377,
+    "tie_rate": 0.9607843137254902
+  },
+  "oriented_auroc": 0.4803921568627451,
+  "archive_draws_matched": 500,
+  "seed": 20261112,
+  "lcg_500": {
+    "requested": 500,
+    "valid": 496,
+    "invalid": 4,
+    "ci95": [
+      0.4592153105345912,
+      0.4967948717948718
+    ],
+    "median": 0.48176274944567626,
+    "minimum": 0.4444444444444444,
+    "maximum": 0.5,
+    "exact_half": 9,
+    "bins": [
+      0,
+      5,
+      10,
+      46,
+      152,
+      185,
+      89,
+      9
+    ]
+  },
+  "xorshift32_10000": {
+    "requested": 10000,
+    "valid": 9958,
+    "invalid": 42,
+    "ci95": [
+      0.4588607594936709,
+      0.4967948717948718
+    ],
+    "median": 0.4810126582278481,
+    "minimum": 0.4383561643835616,
+    "maximum": 0.5,
+    "exact_half": 153,
+    "bins": [
+      3,
+      27,
+      288,
+      1140,
+      2929,
+      3760,
+      1658,
+      153
+    ]
+  },
+  "bin_labels": [
+    "<.44",
+    ".44–.45",
+    ".45–.46",
+    ".46–.47",
+    ".47–.48",
+    ".48–.49",
+    ".49–<.50",
+    "=.50"
+  ],
+  "limitations": "Conditional on frozen labels, binary recognition and empirical task clusters; not semantic ground truth or coverage proof."
+}

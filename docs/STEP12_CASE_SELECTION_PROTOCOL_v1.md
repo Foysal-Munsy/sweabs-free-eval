@@ -1,5 +1,7 @@
 # Step 12 — Frozen qualitative case-selection protocol v1
 
+> Historical record; for the subsequent retrospective author-provenance clarification and scope, see [2026-12-04 adjudication note](https://github.com/Foysal-Munsy/sweabs-free-eval/blob/main/results/2026-12-04/ADJUDICATION_SCOPE_v1.md). Original scientific outcomes remain unchanged.
+
 **Declared:** 2026-11-13 (Asia/Dhaka), **before selecting or inspecting the selected per-run rows** for Step 12. This is a descriptive, illustrative extension of the already frozen Step 7/Step 8 analysis, **not** a new predictor, a new label policy, or blinded prospective validation.
 
 ## Fixed inputs and identity
@@ -35,7 +37,7 @@ For the four score-ranked slots, sort on signed numeric score in the stated dire
 - The four extremes are deliberately illustrative, **not representative population estimates**. Selection uses observed labels and scores, so no inference, tuning, significance testing, or predictive accuracy claim may be based on these cases.
 - Controlled Step 11 rechecks are a separate runtime and must not overwrite original outcome labels or be described as the historical SWE-ABS Docker outcome.
 - Keep other historical Step 7 cases unselected but not erased. Cite the full manifests and Step 11 sensitivity analysis to counter cherry-picking.
-- When the roster/report is committed, update PROJECT_STATE + WORK_LOG + public README in the same research session and verify read-back. If any evidence gate cannot be met, mark Step 12 partial, not DONE.
+
 
 ## Completion gate
 

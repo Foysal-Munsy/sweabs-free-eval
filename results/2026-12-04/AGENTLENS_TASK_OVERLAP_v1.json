@@ -1,0 +1,122 @@
+{
+  "agentlens_commit": "574cceec772760861296fade85e1f78d7c694024",
+  "agentlens_task_blob": "427a999e2c854f166d4ace6b43ee68977bed5c9d",
+  "frozen_public_commit": "a80b826356ec3545e5436dcb7750030aff2ab606",
+  "our_label_blob": "7c79160e45b4d9a2460f6ef55e8c40171e8c844d",
+  "agentlens_tasks": 47,
+  "our_tasks": 73,
+  "overlap": [
+    {
+      "task": "astropy__astropy-13236",
+      "agentlens_donors": 5,
+      "ours": 2,
+      "primary_pass": 2,
+      "primary_fail": 0,
+      "excluded": 0
+    },
+    {
+      "task": "psf__requests-1142",
+      "agentlens_donors": 5,
+      "ours": 3,
+      "primary_pass": 2,
+      "primary_fail": 0,
+      "excluded": 1
+    },
+    {
+      "task": "pydata__xarray-4075",
+      "agentlens_donors": 5,
+      "ours": 3,
+      "primary_pass": 3,
+      "primary_fail": 0,
+      "excluded": 0
+    },
+    {
+      "task": "pylint-dev__pylint-4970",
+      "agentlens_donors": 5,
+      "ours": 2,
+      "primary_pass": 2,
+      "primary_fail": 0,
+      "excluded": 0
+    },
+    {
+      "task": "scikit-learn__scikit-learn-11310",
+      "agentlens_donors": 5,
+      "ours": 3,
+      "primary_pass": 3,
+      "primary_fail": 0,
+      "excluded": 0
+    },
+    {
+      "task": "sphinx-doc__sphinx-10466",
+      "agentlens_donors": 5,
+      "ours": 3,
+      "primary_pass": 3,
+      "primary_fail": 0,
+      "excluded": 0
+    }
+  ],
+  "overlap_runs": 16,
+  "overlap_primary_pass": 15,
+  "overlap_primary_fail": 0,
+  "overlap_excluded": 1,
+  "source_dataset_summary": {
+    "dataset_name": "AgentLens-Bench",
+    "version": "1.0",
+    "config": {
+      "merge_k": 5,
+      "seed": 42,
+      "task_timeout": 300,
+      "ideal_threshold": 70,
+      "lucky_threshold": 47
+    },
+    "stats": {
+      "tasks": 47,
+      "tasks_skipped": 13,
+      "trajectories": 1815,
+      "passing": 1136,
+      "failing": 679,
+      "models": 8
+    },
+    "tier_distribution": {
+      "ideal": 229,
+      "solid": 785,
+      "lucky": 122,
+      "partial_fail": 373,
+      "off_track": 306
+    },
+    "curation_table": [
+      {
+        "strategy": "Random (all passing)",
+        "k": 1136,
+        "ideal_pct": 20.2,
+        "solid_pct": 69.1,
+        "lucky_pct": 10.7,
+        "mean_coherence": 0.576,
+        "mean_score": 60.8,
+        "min_score": 22
+      },
+      {
+        "strategy": "Top-50 by score",
+        "k": 50,
+        "ideal_pct": 100,
+        "solid_pct": 0,
+        "lucky_pct": 0,
+        "mean_coherence": 0.725,
+        "mean_score": 81.6,
+        "min_score": 78
+      },
+      {
+        "strategy": "Top-25 by score",
+        "k": 25,
+        "ideal_pct": 100,
+        "solid_pct": 0,
+        "lucky_pct": 0,
+        "mean_coherence": 0.816,
+        "mean_score": 84.6,
+        "min_score": 80
+      }
+    ],
+    "elapsed_seconds": 248.8
+  },
+  "notes": "Task-ID overlap only, not exact run identity. External references not validated for our scaffold. All primary eligible overlap rows are negative; no AP/AUROC comparison of strengthened failures possible on this subset."
+}

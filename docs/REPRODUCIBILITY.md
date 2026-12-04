@@ -1,5 +1,7 @@
 # Reproducibility and Artifact Provenance
 
+> Historical record; for the subsequent retrospective author-provenance clarification and scope, see [2026-12-04 adjudication note](https://github.com/Foysal-Munsy/sweabs-free-eval/blob/main/results/2026-12-04/ADJUDICATION_SCOPE_v1.md). Original scientific outcomes remain unchanged.
+
 This is a source- and script-oriented reproduction guide for the archived exploratory analysis. Exact original Docker test runs and their complete historical raw ZIPs are **not** all independently accessible from the public repository. Rebuilding the derived trajectory features/statistics is narrower than re-validating every SWE-ABS semantic failure.
 
 ## Pinned inputs
@@ -32,11 +34,15 @@ python scripts/step12_cases.py --check --recount-source
 
 The source-backed checks download public trajectories and may require substantial bandwidth and memory. They do **not** rerun all SWE-ABS augmented Docker tests. See the [Step 11 reproduction workflow](../.github/workflows/step11-reproduction.yml) ([successful audited run #43260088649](https://github.com/Foysal-Munsy/sweabs-free-eval/actions/runs/43260088649)) and [Step 12 case audit workflow](../.github/workflows/step12-qualitative-audit.yml) ([successful run #43440488895](https://github.com/Foysal-Munsy/sweabs-free-eval/actions/runs/43440488895)).
 
-## Additional supervisor-question diagnostics (2026-11-23)
+## Additional supplementary diagnostics (2026-11-23)
 
 [Versioned post-hoc supplement](../results/2026-11-23/) contains a checked reproduction of the Step 10 binary-verification bootstrap interval, exact tie counts, hypothetical outcome-eligibility toggles, five positive-task summaries and 31 documentary evidence profiles. It does **not** replace the original results, adjudicate semantic ground truth, or add new Docker tests. Its duplicate analysis of the original v2 CI matched all 496 valid two-class resamples' interval endpoints; a separate 10,000-draw PRNG diagnostic had similar endpoints. **Small-positive-task uncertainty remains substantial.**
 
-**Chronological tool-call edge to audit:** The frozen Step 8 concept counts editor calls after the *last tool call* recognized as verification. The Step 9 extractor currently uses **assistant message index** `ix`, so a hypothetical verification tool call followed by `file_editor` within the *same* assistant message would return 0 rather than 1. All 198 recorded rows happen to have `tool_calls_total == assistant_message_count`, but that aggregate equality alone does not prove there were no multi-call messages. Therefore exact individual tool-call sequencing in the pinned raw source remains an **unverified edge case**; inspect raw `assistant.tool_calls` lengths per message and, if relevant, release a versioned implementation amendment and analysis. Do not silently edit the original Step 8 definition or replace frozen v1 CSVs.
+**Chronological tool-call edge resolved for the frozen cohort:** A pinned-source chronology audit of all 198 matched trajectories found 9,388 assistant messages, each with exactly one tool call, and no chronology discrepancy. The general same-message implementation limitation remains relevant to future datasets. See the [versioned technical verification](../results/2026-12-04/TECHNICAL_VERIFICATION_REPORT_v1.md). No frozen data changed.
+
+## December supplementary reproducibility
+
+[Versioned scientific diagnostics and replay instructions](../results/2026-12-04/) record the technical, statistical and raw archive evidence extensions. The two restricted archives were recovered and audited for 31 cases; public Actions artifact retention does not provide those raw ZIPs to external readers. No independent human semantic review or original Docker replay is established.
 
 ## Manuscript
 

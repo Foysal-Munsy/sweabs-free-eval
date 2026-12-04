@@ -1,5 +1,7 @@
 # Step 5 — Historical 83-run raw-evidence reconciliation
 
+> Historical record; for the subsequent retrospective author-provenance clarification and scope, see [2026-12-04 adjudication note](https://github.com/Foysal-Munsy/sweabs-free-eval/blob/main/results/2026-12-04/ADJUDICATION_SCOPE_v1.md). Original scientific outcomes remain unchanged.
+
 **Date:** 2026-11-12  
 **Study:** SWE-ABS Free Evaluation, Gemini 3 Flash originally passing patches  
 **Status:** Completed at the *provisional strengthened-test label* level. Independent semantic validity of augmented FAIL tests remains pending (Step 6).
@@ -79,10 +81,10 @@ python scripts/reaudit_historical_83.py \
 
 ### Private raw evidence preservation
 
-A ZIP containing 83 selected per-patch artifacts, the earlier failed Sample 1 offset-5 attempt, and an artifact hash manifest was backed up to the owner's **private ChatGPT Library** at `/Research/SWE-ABS/2026-11-12/sweabs_historical_83_raw_evidence_private.zip`. It was materialized back, passed ZIP integrity verification, and matched SHA-256 `cc7c5f4280c3dd7e4ccfb34f55ea151f472435e33d1e7465fb73cf9c75c586e4` (2,790,331 bytes; 86 ZIP entries). **Not a public GitHub file.** Some raw logs or test fixtures may contain sensitive strings; no public release was attempted.
+A ZIP containing 83 selected per-patch artifacts, the earlier failed Sample 1 offset-5 attempt, and an artifact hash manifest was backed up to restricted research evidence storage. It was materialized back, passed ZIP integrity verification, and matched SHA-256 `cc7c5f4280c3dd7e4ccfb34f55ea151f472435e33d1e7465fb73cf9c75c586e4` (2,790,331 bytes; 86 ZIP entries). **Not a public GitHub file.** Some raw logs or test fixtures may contain sensitive strings; no public release was attempted.
 
 ## Outstanding limitations and next step
 
 **Step 5 is complete as an evidence reconciliation, not as semantic test validity confirmation.** Thirty-one provisional FAIL labels across all samples still need independent augmented-test soundness review. Fourteen UNVERIFIED runs cannot be treated as FAIL, or as confirmed PASS, without controlled examination or documented exclusion. Repeated instance IDs require task-aware statistical analysis.
 
-**Next: Step 6 — Review provisional FAIL augmented tests for validity.** Group by unique task ID, inspect the asserted behavior and environment dependencies, retain structured review outcomes, and update PROJECT_STATE/WORK_LOG/README without rewriting raw v1/v2 evidence.
+**Next: Step 6 — Review provisional FAIL augmented tests for validity.** Group by unique task ID, inspect the asserted behavior and environment dependencies, retain structured review outcomes, and preserve raw v1/v2 evidence.

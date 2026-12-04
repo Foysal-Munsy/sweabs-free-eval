@@ -1,0 +1,115 @@
+{
+  "source_commit": "a80b826356ec3545e5436dcb7750030aff2ab606",
+  "exact_identity_rows": 198,
+  "primary_negative_runs": 153,
+  "primary_positive_runs": 9,
+  "primary_duplicate_auroc": 0.48946986201888165,
+  "unresolved_runs": 16,
+  "unresolved_tasks": 8,
+  "scenarios_verified": 764,
+  "max_absolute_scenario_error": 0,
+  "median_convention": "mean of two central ordered values for even n; archived median field is upper middle",
+  "summaries": {
+    "run:2": {
+      "scenarios": 120,
+      "minimum": 0.47831253713606653,
+      "lower_middle": 0.5555555555555556,
+      "upper_middle": 0.5558526440879382,
+      "archived_median_field": 0.5558526440879382,
+      "conventional_median": 0.5557040998217468,
+      "delta": -0.00014854426619137495,
+      "maximum": 0.5822935234699941,
+      "added_runs_range": [
+        2,
+        2
+      ],
+      "strictly_above_half": 111,
+      "exactly_half": 0
+    },
+    "run:3": {
+      "scenarios": 560,
+      "minimum": 0.49727668845315903,
+      "lower_middle": 0.576797385620915,
+      "upper_middle": 0.576797385620915,
+      "archived_median_field": 0.576797385620915,
+      "conventional_median": 0.576797385620915,
+      "delta": 0,
+      "maximum": 0.6171023965141612,
+      "added_runs_range": [
+        3,
+        3
+      ],
+      "strictly_above_half": 559,
+      "exactly_half": 0
+    },
+    "task:2": {
+      "scenarios": 28,
+      "minimum": 0.514161220043573,
+      "lower_middle": 0.5894024276377218,
+      "upper_middle": 0.5898692810457516,
+      "archived_median_field": 0.5898692810457516,
+      "conventional_median": 0.5896358543417367,
+      "delta": -0.00023342670401493848,
+      "maximum": 0.6496265172735761,
+      "added_runs_range": [
+        2,
+        6
+      ],
+      "strictly_above_half": 28,
+      "exactly_half": 0
+    },
+    "task:3": {
+      "scenarios": 56,
+      "minimum": 0.5443510737628384,
+      "lower_middle": 0.6204481792717087,
+      "upper_middle": 0.6217864923747277,
+      "archived_median_field": 0.6217864923747277,
+      "conventional_median": 0.6211173358232183,
+      "delta": -0.0006691565515094533,
+      "maximum": 0.682237600922722,
+      "added_runs_range": [
+        4,
+        8
+      ],
+      "strictly_above_half": 56,
+      "exactly_half": 0
+    }
+  },
+  "historical_alternate_bootstrap": {
+    "seed": 7919,
+    "index_rule": "floor(unsigned_state * cluster_count / 2^32)",
+    "requested": 10000,
+    "valid": 9940,
+    "invalid": 60,
+    "ci95": [
+      0.4588607594936709,
+      0.49683544303797467
+    ],
+    "median": 0.4811320754716981,
+    "minimum": 0.43137254901960786,
+    "maximum": 0.5,
+    "exact_half": 165,
+    "bins": [
+      2,
+      45,
+      261,
+      1174,
+      2859,
+      3720,
+      1714,
+      165
+    ],
+    "archive_summary_checks": {
+      "valid": true,
+      "invalid": true,
+      "ci": true,
+      "median": true,
+      "minimum": true,
+      "maximum": true,
+      "exact_half": true,
+      "bins": true
+    },
+    "all_summary_checks_match": true
+  },
+  "scope": "Hypothetical additions to primary positives only; no actual labels changed; not confidence intervals or independent adjudication."
+}
