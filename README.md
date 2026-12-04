@@ -51,6 +51,8 @@ The original frozen [indicator specification](docs/STEP8_FROZEN_INDICATORS_v1.md
 
 ## Limitations
 
+The research author retrospectively confirms personally making the 31 original classifications, with AI assistance limited to CSV preparation (author report, 2026-12-04). See the [versioned author provenance and limitations](results/2026-12-04/AUTHOR_ADJUDICATION_PROVENANCE_v1.md) and [case ledger](results/2026-12-04/STEP6_FAIL_REVIEW_31_AUTHOR_CONFIRMED_v2.csv). This is not independently verified human ground truth; no inter-rater reliability is established and no labels have changed.
+
 The 31 original runner FAILs were reviewed against documentary evidence: **9 issue-aligned**, **4 invalid-test**, **2 environment-sensitive**, and **16 unresolved**; these are **not** human gold labels. Fourteen original outcomes remain UNVERIFIED. The conservative analysis has only five distinct positive tasks, repeated runs share tasks, and task difficulty, PASS-only selection, a single agent/model source and incomplete external validation limit generalization. A task-aware confidence interval does not eliminate these threats. The original raw result ZIPs are not all publicly republished, and later controlled test rechecks were not identical historical Docker reruns.
 
 Evidence: [failure-validity review](results/2026-11-12/STEP6_FAIL_VALIDITY_REVIEW.md), [bounded scientific conclusion](results/2026-11-12/STEP11_SCOPE_LIMITED_CLOSURE_DECISION_v1.md), [reproduction audit](results/2026-11-12/STEP11_REPRO_AND_ROBUSTNESS_v1.md).
