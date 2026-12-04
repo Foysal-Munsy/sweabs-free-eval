@@ -44,6 +44,7 @@ The conservative analysis is inconclusive: the primary interval spans 0.5, and o
 | [Results](results/) | Archived run outcomes, validity reviews, AUROC JSON and qualitative audit |
 | [Supplementary diagnostics (2026-11-23)](results/2026-11-23/) | Post-hoc bootstrap/tie diagnostics, borderline-case sensitivity, task summaries and 31-case evidence profiles |
 | [Versioned scientific diagnostics (2026-12-04)](results/2026-12-04/) | Technical verification, sensitivity corrections, task/policy diagnostics, raw evidence audit and reproducibility scripts |
+| [Related-work evidence audit (2026-12-04)](docs/RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v1.md) | Targeted source verification, comparison scope, competing explanations and [candidate supplemental bibliography](paper/references_related_work_2026-12-04_v1.bib) |
 | [Code](scripts/) | Evaluation, extraction, statistical analysis and audit scripts |
 | [Tests](tests/) | Parser and pipeline unit tests |
 | [Workflows](.github/workflows/) | Docker evaluation, source-audit CI and read-only manuscript compilation |
