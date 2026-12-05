@@ -32,22 +32,22 @@ Counts and provenance: [original runner v2](results/2026-11-12/sweabs_full_198_c
 
 Under alternative, less restrictive provisional runner-label policies, duplicate-command AUROC changes to **0.721** (noninvalid sensitivity) or **0.708** (all runner FAILs). The fixed indicator is unchanged; the outcome-policy and eligible run set differ. These comparisons do **not** demonstrate true semantic-defect prediction. Source: [corrected Step 10 results](results/2026-11-12/STEP10_AUROC_TASK_CLUSTER_v2.json).
 
-The conservative analysis is inconclusive: the primary interval spans 0.5, and only five task IDs contribute positive evidence. Eight deterministically selected qualitative cases illustrate high-duplication passing runs, low-duplication failures, disputed enhanced assertions, skipped tests, and tested-patch overlap; they are illustrative rather than representative. See [case report](results/2026-11-13/STEP12_QUALITATIVE_CASE_REPORT_v1.md).
+The conservative analysis is inconclusive: the primary duplicate-command interval spans 0.5, and only five task IDs contribute positive evidence. Eight deterministically selected qualitative cases illustrate high-duplication passing runs, low-duplication failures, disputed enhanced assertions, skipped tests, and tested-patch overlap; they are illustrative rather than representative. See [case report](results/2026-11-13/STEP12_QUALITATIVE_CASE_REPORT_v1.md).
 
 ## Research materials
 
 | Resource | Contents |
 | --- | --- |
-| [Paper](paper/) | Editable LaTeX manuscript, bibliography and figure/table source |
+| [Literature bibliographies](paper/) | Versioned supplemental reference lists for the related-work evidence audit |
 | [Methodology](docs/METHODOLOGY.md) | Population, exact patch matching, indicators, label policy and analysis design |
 | [Reproducibility](docs/REPRODUCIBILITY.md) | Pinned inputs, checks, computing environment and evidence boundaries |
 | [Results](results/) | Archived run outcomes, validity reviews, AUROC JSON and qualitative audit |
 | [Supplementary diagnostics (2026-11-23)](results/2026-11-23/) | Post-hoc bootstrap/tie diagnostics, borderline-case sensitivity, task summaries and 31-case evidence profiles |
 | [Versioned scientific diagnostics (2026-12-04)](results/2026-12-04/) | Technical verification, sensitivity corrections, task/policy diagnostics, raw evidence audit and reproducibility scripts |
-| [Related-work evidence audit v2 (2026-12-04)](docs/RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v2.md) | Targeted source comparison extending [v1](docs/RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v1.md), competing explanations, [supplemental bibliography v2](paper/references_related_work_2026-12-04_v2.bib) [historical-draft citation audit](paper/LITERATURE_CLAIM_AUDIT_2026-12-04_v1.md) and [standalone literature candidate](paper/related_work_2026-12-04_candidate.tex) |
+| [Related-work evidence audit v2 (2026-12-04)](docs/RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v2.md) | Targeted source comparison extending [v1](docs/RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v1.md), competing explanations, and [supplemental bibliography v2](paper/references_related_work_2026-12-04_v2.bib) |
 | [Code](scripts/) | Evaluation, extraction, statistical analysis and audit scripts |
 | [Tests](tests/) | Parser and pipeline unit tests |
-| [Workflows](.github/workflows/) | Docker evaluation, source-audit CI and read-only manuscript compilation |
+| [Workflows](.github/workflows/) | Docker evaluation and source-audit CI |
 
 The original frozen [indicator specification](docs/STEP8_FROZEN_INDICATORS_v1.md) and [qualitative selection protocol](docs/STEP12_CASE_SELECTION_PROTOCOL_v1.md) are maintained alongside the scientific evidence.
 

@@ -44,11 +44,9 @@ The source-backed checks download public trajectories and may require substantia
 
 [Versioned scientific diagnostics and replay instructions](../results/2026-12-04/) record the technical, statistical and raw archive evidence extensions. The two restricted archives were recovered and audited for 31 cases; public Actions artifact retention does not provide those raw ZIPs to external readers. No independent human semantic review or original Docker replay is established.
 
-## Manuscript
+## Literature supplements
 
-`paper/` provides a working IEEEtran journal-style LaTeX manuscript. The paper-build workflow compiles it with BibTeX and publishes a PDF preview plus an import-ready source ZIP as short-retention GitHub Actions artifacts:
-
-[Read-only manuscript build workflow](../.github/workflows/paper-latex-build.yml) · [Example successful six-page build](https://github.com/Foysal-Munsy/sweabs-free-eval/actions/runs/43454789699).
+The [supplemental bibliography](../paper/) and [related-work evidence audit](RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v2.md) accompany the replication package. Manuscript preparation is separate from the scientific evaluation and reproduction workflows.
 
 ## Independent checks and limitations
 
