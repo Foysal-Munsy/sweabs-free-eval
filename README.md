@@ -1,62 +1,90 @@
-# Trajectory Signals Under Strengthened Coding-Agent Evaluation
+# Does “Messy” Equal “Wrong”?
 
-Reproducible exploratory study of whether lightweight trajectory-process indicators are associated with failure under **SWE-ABS strengthened tests** among coding-agent runs that originally passed standard SWE-bench Verified evaluation.
+**Replication package | Coding-agent trajectories and SWE-ABS strengthened tests**
 
-The study evaluates **runner-observed outcomes**, not independently human-adjudicated semantic defects. No trained or externally validated failure predictor is claimed.
+This exploratory study asks whether simple patterns in a coding agent's original trajectory help distinguish patches that fail strengthened tests, even when those patches already passed standard SWE-bench Verified evaluation.
 
-## Research question
+**Main finding:** Duplicate-command rate shows little discrimination under the conservative primary outcome policy (AUROC 0.489), but a higher association under broader provisional runner-failure policies. This is evidence of sensitivity to outcome definitions and eligible runs, not a validated semantic-defect predictor.
 
-> Among coding-agent runs that pass the standard evaluation, do simple original-trajectory indicators help distinguish patches that fail under strengthened tests?
+## Start here
 
-## Study at a glance
+| I want to understand… | Where to go |
+| --- | --- |
+| How the study was conducted | [Methodology](docs/METHODOLOGY.md) |
+| The main numerical results | [Corrected quantitative results](results/2026-11-12/STEP10_AUROC_TASK_CLUSTER_v2.json) and [interpretation](results/2026-11-12/STEP10_QUANTITATIVE_REPORT_v1.md) |
+| The evidence behind each outcome | [Results index](results/) and [case ledger](results/2026-12-04/STEP6_FAIL_REVIEW_31_AUTHOR_CONFIRMED_v2.csv) |
+| How to reproduce the analysis | [Reproducibility guide](docs/REPRODUCIBILITY.md) |
+| Related studies and references | [Literature](literature/) |
+
+## Study design
 
 | Item | Recorded evidence |
 | --- | --- |
-| Trajectory source | [Gemini 3 Flash SWE-bench Verified trajectories](https://huggingface.co/datasets/tarsur385/swe-verified-gemini3-flash-trajectories) (pinned revision in [methods](docs/METHODOLOGY.md)) |
-| Selected originally successful runs | **198** across **73** distinct task IDs |
-| Original strengthened-test runner outcomes | **153 PASS · 31 provisional FAIL · 14 UNVERIFIED** |
-| Primary conservative analysis | **153 PASS · 9 documentary-supported provisional FAIL · 36 excluded** (162 runs, 61 tasks, only **5 positive task IDs**) |
-| Trajectory features | Four fixed, transparent process proxies |
-| Uncertainty estimation | 500 task-cluster bootstrap resamples; original task IDs remain the clustering unit |
+| Trajectory source | [Gemini 3 Flash SWE-bench Verified trajectories](https://huggingface.co/datasets/tarsur385/swe-verified-gemini3-flash-trajectories); 296 source runs |
+| Selected runs | 198 originally successful runs across 73 distinct task IDs |
+| Strengthened evaluation | [SWE-Bench Verified ABS](https://huggingface.co/datasets/OpenAgentLab/SWE-Bench_Verified_ABS), executed with a Docker-capable GitHub Actions runner |
+| Original runner outcomes | 153 PASS, 31 provisional FAIL, 14 UNVERIFIED |
+| Primary analysis | 153 PASS, 9 provisional issue-aligned FAIL, 36 excluded (162 eligible runs across 61 tasks; 5 positive task IDs) |
+| Analysis | Four fixed individual indicators, oriented AUROC, 500 task-cluster bootstrap draws (496 valid under the primary policy) |
 
-Counts and provenance: [original runner v2](results/2026-11-12/sweabs_full_198_cumulative_v2.csv), [Step 7 label policy](results/2026-11-12/STEP7_TRIAGE_AND_LABEL_POLICY.md), [Step 9 coverage](results/2026-11-12/STEP9_COVERAGE_v1.json).
+Each trajectory is joined to the evaluated patch using sample, task ID and SHA-256 of the submitted patch, not task ID alone. See the [pinned inputs](docs/REPRODUCIBILITY.md), [original runner table](results/2026-11-12/sweabs_full_198_cumulative_v2.csv), [label policy](results/2026-11-12/STEP7_TRIAGE_AND_LABEL_POLICY.md) and [feature coverage](results/2026-11-12/STEP9_COVERAGE_v1.json).
 
 ## Main findings
 
-| Fixed indicator (higher = presumed messier) | Primary AUROC | 95% task-cluster bootstrap interval |
+AUROC is the area under the receiver operating characteristic curve. A value of 0.5 represents chance-level ranking; the score direction is fixed in advance of the feature-outcome association analysis.
+
+| Original-trajectory indicator | Primary AUROC | 95% task-cluster bootstrap interval |
 | --- | ---: | --- |
-| Duplicate terminal-command rate | **0.489** | 0.270–0.706 |
-| Explicit terminal-error rate | **0.599** | 0.420–0.790 |
-| No recognized verification command | **0.480** | 0.459–0.497 |
-| Editor calls after final recognized verification | **0.435** | 0.166–0.757 |
+| Duplicate terminal-command rate | 0.489 | 0.270–0.706 |
+| Explicit terminal-error rate | 0.599 | 0.420–0.790 |
+| No recognized verification command | 0.480 | 0.459–0.497 |
+| Editor calls after last recognized verification | 0.435 | 0.166–0.757 |
 
-Under alternative, less restrictive provisional runner-label policies, duplicate-command AUROC changes to **0.721** (noninvalid sensitivity) or **0.708** (all runner FAILs). The fixed indicator is unchanged; the outcome-policy and eligible run set differ. These comparisons do **not** demonstrate true semantic-defect prediction. Source: [corrected Step 10 results](results/2026-11-12/STEP10_AUROC_TASK_CLUSTER_v2.json).
+The same duplicate-command indicator produces different estimates when outcome eligibility changes:
 
-The conservative analysis is inconclusive: the primary duplicate-command interval spans 0.5, and only five task IDs contribute positive evidence. Eight deterministically selected qualitative cases illustrate high-duplication passing runs, low-duplication failures, disputed enhanced assertions, skipped tests, and tested-patch overlap; they are illustrative rather than representative. See [case report](results/2026-11-13/STEP12_QUALITATIVE_CASE_REPORT_v1.md).
+| Outcome policy | PASS | Provisional FAIL | Excluded | Duplicate-command AUROC |
+| --- | ---: | ---: | ---: | ---: |
+| Conservative primary (issue-aligned failures) | 153 | 9 | 36 | 0.489 |
+| Exclude invalid-test failures | 153 | 27 | 18 | 0.721 |
+| Include all runner failures | 153 | 31 | 14 | 0.708 |
+| Hypothetical backend skips as PASS | 162 | 9 | 27 | 0.478 |
 
-## Research materials
+Source: [corrected Step 10 results (all four indicators and policies)](results/2026-11-12/STEP10_AUROC_TASK_CLUSTER_v2.json).
 
-| Resource | Contents |
+These comparisons are descriptive: outcome eligibility and the task mixture change together. The narrow binary-verification interval reflects the observed binary support and many tied scores, not strong evidence of precise generalizable prediction. See the [bootstrap diagnostic](results/2026-12-04/TECHNICAL_VERIFICATION_REPORT_v1.md) and [policy/cohort decomposition](results/2026-12-04/POLICY_COHORT_DECOMPOSITION_REPORT_v1.md).
+
+## Reproduce the main numerical results
+
+With Python 3.11, run from a local checkout:
+
+```bash
+git clone https://github.com/Foysal-Munsy/sweabs-free-eval.git
+cd sweabs-free-eval
+python scripts/step10_analyze_frozen_features.py --check
+```
+
+This uses the archived [features](results/2026-11-12/STEP9_TRAJECTORY_FEATURES_v1.csv) and [analysis labels](results/2026-11-12/STEP7_ANALYSIS_LABELS_v1.csv) and checks the corrected AUROC/interval output. It requires only the Python standard library after checkout; it does not download trajectories or rerun Docker tests.
+
+For source-backed feature extraction, additional diagnostics, unit tests and the exact evaluation environment, use the [full reproduction guide](docs/REPRODUCIBILITY.md).
+
+## Repository structure
+
+| Directory | Contents |
 | --- | --- |
-| [Literature bibliographies](paper/) | Versioned supplemental reference lists for the related-work evidence audit |
-| [Methodology](docs/METHODOLOGY.md) | Population, exact patch matching, indicators, label policy and analysis design |
-| [Reproducibility](docs/REPRODUCIBILITY.md) | Pinned inputs, checks, computing environment and evidence boundaries |
-| [Results](results/) | Archived run outcomes, validity reviews, AUROC JSON and qualitative audit |
-| [Supplementary diagnostics (2026-11-23)](results/2026-11-23/) | Post-hoc bootstrap/tie diagnostics, borderline-case sensitivity, task summaries and 31-case evidence profiles |
-| [Versioned scientific diagnostics (2026-12-04)](results/2026-12-04/) | Technical verification, sensitivity corrections, task/policy diagnostics, raw evidence audit and reproducibility scripts |
-| [Related-work evidence audit v2 (2026-12-04)](docs/RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v2.md) | Targeted source comparison extending [v1](docs/RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v1.md), competing explanations, and [supplemental bibliography v2](paper/references_related_work_2026-12-04_v2.bib) |
-| [Code](scripts/) | Evaluation, extraction, statistical analysis and audit scripts |
-| [Tests](tests/) | Parser and pipeline unit tests |
-| [Workflows](.github/workflows/) | Docker evaluation and source-audit CI |
+| [docs/](docs/) | Methodology, indicator specification, reproduction guide and literature comparison |
+| [results/](results/) | Versioned runner outcomes, feature tables, statistical outputs and technical evidence |
+| [scripts/](scripts/) | Evaluation, trajectory extraction, analysis and audit code |
+| [tests/](tests/) | Pipeline and feature-extraction unit tests |
+| [literature/](literature/) | Versioned supplemental bibliographies and literature audit links |
+| [.github/workflows/](.github/workflows/) | Evaluation and reproducibility workflows |
 
-The original frozen [indicator specification](docs/STEP8_FROZEN_INDICATORS_v1.md) and [qualitative selection protocol](docs/STEP12_CASE_SELECTION_PROTOCOL_v1.md) are maintained alongside the scientific evidence.
+For additional findings, see the [November supplementary diagnostics](results/2026-11-23/), [December diagnostic reports and replay instructions](results/2026-12-04/) and [eight illustrative qualitative cases](results/2026-11-13/STEP12_QUALITATIVE_CASE_REPORT_v1.md).
 
-## Limitations
+## Interpretation and limitations
 
-The research author retrospectively confirms personally making the 31 original classifications, with AI assistance limited to CSV preparation (author report, 2026-12-04). See the [versioned author provenance](results/2026-12-04/AUTHOR_ADJUDICATION_PROVENANCE_v1.md), [case ledger](results/2026-12-04/STEP6_FAIL_REVIEW_31_AUTHOR_CONFIRMED_v2.csv) and [single-author scope and limitations](results/2026-12-04/ADJUDICATION_SCOPE_v1.md). No independent human validation or inter-rater reliability is established; no labels have changed.
+- The 31 historical runner FAILs were classified as 9 issue-aligned, 4 invalid-test, 2 environment-sensitive and 16 unresolved. The author retrospectively reports making the decisions personally, with AI used for CSV preparation. These are provisional single-author judgments, not independent semantic ground truth. See [author provenance](results/2026-12-04/AUTHOR_ADJUDICATION_PROVENANCE_v1.md) and [adjudication scope](results/2026-12-04/ADJUDICATION_SCOPE_v1.md).
+- The primary analysis has only five positive task IDs and two within-task positive-negative pairs. Task dependence, task difficulty, selection of originally successful runs and a single model source limit interpretation and generalization.
+- The four indicators are transparent observables, not direct measures of intent, adequate testing or semantic correctness. No trained or externally validated predictor is claimed.
+- The original 14 UNVERIFIED outcomes remain unchanged. Some historical raw run archives are not publicly redistributed; a replay of the numerical analysis is not equivalent to independently rerunning all original Docker tests.
 
-The 31 original runner FAILs were reviewed against documentary evidence: **9 issue-aligned**, **4 invalid-test**, **2 environment-sensitive**, and **16 unresolved**; these are **not** human gold labels. Fourteen original outcomes remain UNVERIFIED. The conservative analysis has only five distinct positive tasks, repeated runs share tasks, and task difficulty, PASS-only selection, a single agent/model source and incomplete external validation limit generalization. A task-aware confidence interval does not eliminate these threats. The original raw result ZIPs are not all publicly republished, and later controlled test rechecks were not identical historical Docker reruns.
-
-Evidence: [failure-validity review](results/2026-11-12/STEP6_FAIL_VALIDITY_REVIEW.md), [bounded scientific conclusion](results/2026-11-12/STEP11_SCOPE_LIMITED_CLOSURE_DECISION_v1.md), [reproduction audit](results/2026-11-12/STEP11_REPRO_AND_ROBUSTNESS_v1.md).
-
-**Interpretation:** The available real-data evidence supports reproducible, label-sensitive exploratory **runner association**. It does not establish that messy trajectories cause incorrect patches, that no relationship exists in other samples, or that a semantic-defect detector is ready for deployment.
+See [scientific scope and evidence boundaries](results/2026-11-12/STEP11_SCOPE_LIMITED_CLOSURE_DECISION_v1.md) and [statistical enhancements](results/2026-12-04/PHASE3_STATISTICAL_ENHANCEMENT_REPORT_v1.md). Original experimental inputs and versioned outputs are preserved.

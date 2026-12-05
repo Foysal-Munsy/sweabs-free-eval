@@ -46,7 +46,7 @@ The source-backed checks download public trajectories and may require substantia
 
 ## Literature supplements
 
-The [supplemental bibliography](../paper/) and [related-work evidence audit](RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v2.md) accompany the replication package. Manuscript preparation is separate from the scientific evaluation and reproduction workflows.
+The [supplemental bibliography](../literature/) and [related-work evidence audit](RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v2.md) accompany the replication package. Manuscript preparation is separate from the scientific evaluation and reproduction workflows.
 
 ## Independent checks and limitations
 

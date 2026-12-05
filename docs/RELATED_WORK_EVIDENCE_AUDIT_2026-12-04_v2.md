@@ -1,6 +1,6 @@
 # Related-work evidence audit and comparison — 2026-12-04, v2
 
-This version extends the [v1 source matrix](RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v1.md), which remains immutable. Read both versions together. This is a targeted review of primary publication records and selected text, not a systematic review or an external metric replication. Findings in the table are reported by the respective authors, not independently reproduced here. Bibliography: [v2 supplemental list](../paper/references_related_work_2026-12-04_v2.bib), which supersedes rather than adds to v1.
+This version extends the [v1 source matrix](RELATED_WORK_EVIDENCE_AUDIT_2026-12-04_v1.md), which remains immutable. Read both versions together. This is a targeted review of primary publication records and selected text, not a systematic review or an external metric replication. Findings in the table are reported by the respective authors, not independently reproduced here. Bibliography: [v2 supplemental list](../literature/references_related_work_2026-12-04_v2.bib), which supersedes rather than adds to v1.
 
 ## Additional comparison matrix
 
