@@ -17,6 +17,7 @@ This directory contains the archived evidence for the study of originally succes
 | [Step 11 scientific scope decision](2026-11-12/STEP11_SCOPE_LIMITED_CLOSURE_DECISION_v1.md) | Explicit limits on semantic correctness and generalization claims |
 | [Step 12 qualitative cases](2026-11-13/STEP12_QUALITATIVE_CASE_REPORT_v1.md) | Eight deterministic illustrative cases and counterexamples |
 | [Step 12 independent recount](2026-11-13/STEP12_SOURCE_RECOUNT_8_v1.json) | Eight pinned source runs; 112 audited feature comparisons, zero mismatches |
+| [Independent second assessment](2026-12-25/README.md) | Two reviewers' classifications of the 31 FAILs, agreement statistics and sensitivity results |
 
 Additional dated files document raw-evidence reconciliation, supported-backend probes, patch-preservation investigations and retrospective technical audit steps. Historical intermediate v1 artifacts remain available for provenance; **Step 10 v2** is the corrected primary quantitative result.
 
