@@ -1,0 +1,272 @@
+{
+  "status": "post-hoc sensitivity; the author was not blinded",
+  "counts": {
+    "invalid_test": 16,
+    "valid_failure": 11,
+    "environment_sensitive": 2,
+    "unresolved": 2
+  },
+  "unanimous": 9,
+  "same_positives_as_R2": true,
+  "scores": {
+    "positives": 11,
+    "positive_tasks": 6,
+    "auroc": {
+      "duplicate_terminal_rate": {
+        "n": 164,
+        "auroc": 0.560606,
+        "ci95": [
+          0.335415,
+          0.744332
+        ],
+        "valid_bootstraps": 499
+      },
+      "terminal_error_rate": {
+        "n": 164,
+        "auroc": 0.561794,
+        "ci95": [
+          0.397657,
+          0.730695
+        ],
+        "valid_bootstraps": 499
+      },
+      "any_verification": {
+        "n": 164,
+        "auroc": 0.480392,
+        "ci95": [
+          0.458333,
+          0.496914
+        ],
+        "valid_bootstraps": 499
+      },
+      "editor_after_last_verification": {
+        "n": 158,
+        "auroc": 0.412492,
+        "ci95": [
+          0.177344,
+          0.68779
+        ],
+        "valid_bootstraps": 499
+      }
+    }
+  },
+  "cases": {
+    "B01": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B02": {
+      "author": "invalid_test",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 3
+    },
+    "B03": {
+      "author": "valid_failure",
+      "R1": "valid_failure",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 3
+    },
+    "B04": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B05": {
+      "author": "environment_sensitive",
+      "R1": "environment_sensitive",
+      "R2": "environment_sensitive",
+      "majority": "environment_sensitive",
+      "votes": 3
+    },
+    "B06": {
+      "author": "unresolved",
+      "R1": "unresolved",
+      "R2": "invalid_test",
+      "majority": "unresolved",
+      "votes": 2
+    },
+    "B07": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B08": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B09": {
+      "author": "valid_failure",
+      "R1": "unresolved",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 2
+    },
+    "B10": {
+      "author": "valid_failure",
+      "R1": "unresolved",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 2
+    },
+    "B11": {
+      "author": "invalid_test",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 3
+    },
+    "B12": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B13": {
+      "author": "environment_sensitive",
+      "R1": "environment_sensitive",
+      "R2": "environment_sensitive",
+      "majority": "environment_sensitive",
+      "votes": 3
+    },
+    "B14": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B15": {
+      "author": "unresolved",
+      "R1": "valid_failure",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 2
+    },
+    "B16": {
+      "author": "valid_failure",
+      "R1": "valid_failure",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 3
+    },
+    "B17": {
+      "author": "invalid_test",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 3
+    },
+    "B18": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B19": {
+      "author": "valid_failure",
+      "R1": "unresolved",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 2
+    },
+    "B20": {
+      "author": "unresolved",
+      "R1": "valid_failure",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 2
+    },
+    "B21": {
+      "author": "invalid_test",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 3
+    },
+    "B22": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B23": {
+      "author": "valid_failure",
+      "R1": "valid_failure",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 3
+    },
+    "B24": {
+      "author": "valid_failure",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B25": {
+      "author": "unresolved",
+      "R1": "valid_failure",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 2
+    },
+    "B26": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B27": {
+      "author": "unresolved",
+      "R1": "unresolved",
+      "R2": "invalid_test",
+      "majority": "unresolved",
+      "votes": 2
+    },
+    "B28": {
+      "author": "valid_failure",
+      "R1": "invalid_test",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 2
+    },
+    "B29": {
+      "author": "valid_failure",
+      "R1": "invalid_test",
+      "R2": "valid_failure",
+      "majority": "valid_failure",
+      "votes": 2
+    },
+    "B30": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    },
+    "B31": {
+      "author": "unresolved",
+      "R1": "invalid_test",
+      "R2": "invalid_test",
+      "majority": "invalid_test",
+      "votes": 2
+    }
+  }
+}
