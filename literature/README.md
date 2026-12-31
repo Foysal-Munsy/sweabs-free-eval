@@ -13,6 +13,6 @@ This directory contains supplemental bibliographies accompanying the study's tar
 | File | Purpose |
 | --- | --- |
 | [Version 2](references_related_work_2026-12-04_v2.bib) | Current supplemental reference list |
-| [Version 1](references_related_work_2026-12-04_v1.bib) | Historical version retained for provenance |
+| [Version 1](references_related_work_2026-12-04_v1.bib) | Historical version retained for provenance (not the current bibliography) |
 
 These are targeted literature supplements, not a systematic review or evidence of an empirical head-to-head comparison. Return to the [research overview](../README.md).

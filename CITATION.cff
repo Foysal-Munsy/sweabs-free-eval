@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it."
+title: "Outcome-Definition Sensitivity of Trajectory Indicators in Strengthened Coding Agent Evaluation"
+type: dataset
+authors:
+  - family-names: Munsy
+    given-names: Foysal
+repository-code: "https://github.com/Foysal-Munsy/sweabs-free-eval"
+url: "https://github.com/Foysal-Munsy/sweabs-free-eval/tree/925a5fe049b79cfefb4efbf5616bc606c1d15e6f"

@@ -42,7 +42,7 @@ The source-backed checks download public trajectories and may require substantia
 
 ## December supplementary reproducibility
 
-[Versioned scientific diagnostics and replay instructions](../results/2026-12-04/) record the technical, statistical and raw archive evidence extensions. The two restricted archives were recovered and audited for 31 cases; public Actions artifact retention does not provide those raw ZIPs to external readers. No independent human semantic review or original Docker replay is established.
+[Versioned scientific diagnostics and replay instructions](../results/2026-12-04/) record the technical, statistical and raw archive evidence extensions. The two restricted archives were recovered and audited for 31 cases; public Actions artifact retention does not provide those raw ZIPs to external readers. The later [independent second assessment](../results/2026-12-25/) adds two reviewers' classifications, but does not establish semantic ground truth or an original Docker replay.
 
 ## Literature supplements
 
@@ -52,4 +52,8 @@ The [supplemental bibliography](../literature/) and [related-work evidence audit
 
 A separate frozen-loader check reproduced the 198 exact matched feature rows; a corrected Step 10 `--check` reproduced AUROCs and task-cluster bootstrap outputs, and Step 12 independently recounted eight exact source trajectories against 112 feature fields with zero mismatches. Sources: [Step 11 technical reproduction](../results/2026-11-12/STEP11_REPRO_AND_ROBUSTNESS_v1.md), [Step 12 independent recount](../results/2026-11-13/STEP12_SOURCE_RECOUNT_8_v1.json).
 
-**Not verified:** independent human/maintainer semantic labels, full historical original Docker-tested-tree equivalence for separately executed controls, new-model transfer, calibrated prediction or public availability of every original result ZIP. The original 14 UNVERIFIED outcomes stay UNVERIFIED.
+**Not verified:** independently established semantic ground truth or maintainer-confirmed labels, full historical original Docker-tested-tree equivalence for separately executed controls, new-model transfer, calibrated prediction or public availability of every original result ZIP. The original 14 UNVERIFIED outcomes stay UNVERIFIED.
+
+## Later manual validation and reviewer assessment
+
+See the [two-reviewer assessment](../results/2026-12-25/) and [aggregate verification-detector validation](../results/2026-12-24/DETECTOR_VALIDATION_SUMMARY.md). These are post-hoc checks; the original labels and detector are unchanged. Historical November and December reports describe the evidence available on their dates.
