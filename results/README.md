@@ -19,6 +19,8 @@ This directory contains the archived evidence for the study of originally succes
 | [Step 12 independent recount](2026-11-13/STEP12_SOURCE_RECOUNT_8_v1.json) | Eight pinned source runs; 112 audited feature comparisons, zero mismatches |
 | [Independent second assessment](2026-12-25/README.md) | Two reviewers' classifications of the 31 FAILs, agreement statistics and sensitivity results |
 
+The [manual detector validation summary](2026-12-24/DETECTOR_VALIDATION_SUMMARY.md) records the aggregate evidence for the post-hoc verification-detector check.
+
 Additional dated files document raw-evidence reconciliation, supported-backend probes, patch-preservation investigations and retrospective technical audit steps. Historical intermediate v1 artifacts remain available for provenance; **Step 10 v2** is the corrected primary quantitative result.
 
 For scientific context see [Methodology](../docs/METHODOLOGY.md) and [Reproducibility](../docs/REPRODUCIBILITY.md). The original `UNVERIFIED` runner outcomes have not been silently changed after later controlled checks.
